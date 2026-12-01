@@ -26,8 +26,108 @@ const RATING_RULES = {
     if (value < 20) return 1;
     if (value < 40) return 2;
     return 3;
+  },
+  rvalue: (value) => {
+    if (value < 2) return 0;
+    if (value < 4) return 1;
+    if (value < 5.5) return 2;
+    return 3;
   }
 };
+
+// Words too generic/common in everyday English to safely fuzzy-match on their own.
+const FUZZY_STOPWORDS = new Set([
+  "event", "shell", "water", "power", "shield", "layer", "layers", "fabric",
+  "fabrics", "liner", "proof", "rating", "ratings", "value", "wool", "sole",
+  "soles", "coating", "coatings", "resistant", "standard", "standards", "type",
+  "types", "tent", "tents", "pad", "pads", "heat", "tech", "gold", "silver",
+  "black", "grid", "alpha", "stretch", "thermal", "pro", "active", "extreme",
+  "tex", "wall", "walls", "down", "fill", "durable", "repellent", "membrane",
+  "membranes", "brand", "brands", "insulation", "breathable", "breathability",
+  "waterproof", "synthetic"
+]);
+
+let fuzzyIndex = [];
+
+function buildFuzzyIndex() {
+  const seen = new Set();
+  fuzzyIndex = [];
+  for (const entry of glossary) {
+    const sources = [entry.term, ...(entry.aliases || [])];
+    for (const source of sources) {
+      const words = source.match(/[A-Za-z][A-Za-z0-9'-]*/g) || [];
+      for (const word of words) {
+        const norm = word.toLowerCase().replace(/[^a-z0-9]/g, "");
+        if (norm.length < 4 || FUZZY_STOPWORDS.has(norm) || /^\d+$/.test(norm)) continue;
+        const dedupeKey = norm + "::" + entry.id;
+        if (seen.has(dedupeKey)) continue;
+        seen.add(dedupeKey);
+        fuzzyIndex.push({ key: norm, entry });
+      }
+    }
+  }
+}
+
+function levenshtein(a, b) {
+  if (a === b) return 0;
+  const al = a.length;
+  const bl = b.length;
+  if (al === 0) return bl;
+  if (bl === 0) return al;
+  let prev = new Array(bl + 1);
+  let curr = new Array(bl + 1);
+  for (let j = 0; j <= bl; j++) prev[j] = j;
+  for (let i = 1; i <= al; i++) {
+    curr[0] = i;
+    for (let j = 1; j <= bl; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      curr[j] = Math.min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + cost);
+    }
+    [prev, curr] = [curr, prev];
+  }
+  return prev[bl];
+}
+
+function fuzzyThreshold(keyLength) {
+  return keyLength <= 6 ? 1 : 2;
+}
+
+function findFuzzyMatches(text, exactMatches) {
+  const isCovered = (start, end) =>
+    exactMatches.some((m) => start < m.end && end > m.start);
+
+  const wordRegex = /[A-Za-z][A-Za-z0-9'-]*/g;
+  const results = [];
+  let m;
+  while ((m = wordRegex.exec(text)) !== null) {
+    const start = m.index;
+    const end = start + m[0].length;
+    if (isCovered(start, end)) continue;
+
+    const norm = m[0].toLowerCase().replace(/[^a-z0-9]/g, "");
+    if (norm.length < 4) continue;
+
+    let best = null;
+    for (const candidate of fuzzyIndex) {
+      if (Math.abs(candidate.key.length - norm.length) > 2) continue;
+      const dist = levenshtein(norm, candidate.key);
+      if (dist <= fuzzyThreshold(candidate.key.length) && (!best || dist < best.dist)) {
+        best = { dist, entry: candidate.entry, key: candidate.key };
+      }
+    }
+    if (best) {
+      results.push({
+        start,
+        end,
+        text: m[0],
+        entry: best.entry,
+        numberCaptured: null,
+        isFuzzy: best.dist > 0
+      });
+    }
+  }
+  return results;
+}
 
 function parseNumber(str) {
   return parseFloat(str.replace(/,/g, ""));
@@ -92,7 +192,9 @@ function renderHighlighted(text, matches) {
   let cursor = 0;
   for (const m of matches) {
     html += escapeHtml(text.slice(cursor, m.start));
-    html += `<mark title="${escapeHtml(m.entry.term)}">${escapeHtml(m.text)}</mark>`;
+    const cls = m.isFuzzy ? ' class="fuzzy"' : "";
+    const title = m.isFuzzy ? `Possible match: ${m.entry.term}` : m.entry.term;
+    html += `<mark${cls} title="${escapeHtml(title)}">${escapeHtml(m.text)}</mark>`;
     cursor = m.end;
   }
   html += escapeHtml(text.slice(cursor));
@@ -129,10 +231,14 @@ function renderResults(matches) {
     if (seen.has(m.entry.id)) continue;
     seen.add(m.entry.id);
     const entry = m.entry;
+    const fuzzyNote = m.isFuzzy
+      ? `<p class="fuzzy-note">Matched as a likely misspelling of "${escapeHtml(entry.term)}" (you typed "${escapeHtml(m.text)}")</p>`
+      : "";
     html += `
       <div class="term-card">
         <span class="category-tag">${escapeHtml(entry.category)}</span>
         <h3>${escapeHtml(entry.term)}</h3>
+        ${fuzzyNote}
         <p class="short-explain">${escapeHtml(entry.short)}</p>
         ${ratingBarHtml(entry.ratingType, m.numberCaptured)}
         <p class="full-explain">${escapeHtml(entry.explain)}</p>
@@ -144,7 +250,24 @@ function renderResults(matches) {
 
 function decode() {
   const text = document.getElementById("spec-input").value;
-  const matches = findMatches(text);
+  const exactMatches = findMatches(text);
+  const fuzzyMatches = findFuzzyMatches(text, exactMatches);
+
+  const combined = [...exactMatches, ...fuzzyMatches].sort((a, b) => {
+    if (a.start !== b.start) return a.start - b.start;
+    if (!!a.isFuzzy !== !!b.isFuzzy) return a.isFuzzy ? 1 : -1;
+    return b.end - b.start - (a.end - a.start);
+  });
+
+  const matches = [];
+  let lastEnd = -1;
+  for (const m of combined) {
+    if (m.start >= lastEnd) {
+      matches.push(m);
+      lastEnd = m.end;
+    }
+  }
+
   renderHighlighted(text, matches);
   renderResults(matches);
 }
@@ -214,6 +337,7 @@ async function init() {
 
   const response = await fetch("glossary.json");
   glossary = await response.json();
+  buildFuzzyIndex();
 
   renderGlossary("");
   renderResults([]);

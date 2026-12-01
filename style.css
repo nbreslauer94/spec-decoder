@@ -132,6 +132,22 @@ textarea {
   padding: 0 0.15em;
 }
 
+.highlighted-output mark.fuzzy {
+  background: transparent;
+  color: inherit;
+  border-bottom: 2px dotted var(--accent);
+  border-radius: 0;
+}
+
+.fuzzy-note {
+  font-size: 0.8rem;
+  color: var(--accent-dark);
+  background: var(--mark-bg);
+  border-radius: 6px;
+  padding: 0.35rem 0.5rem;
+  margin: 0.3rem 0;
+}
+
 .results-list {
   margin-top: 1rem;
   display: flex;
