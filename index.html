@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spec Decoder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>Spec Decoder</h1>
+    <p class="tagline">Gear jargon, explained in plain English.</p>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="decode" role="tab" aria-selected="true">Decode</button>
+    <button class="tab-btn" data-tab="glossary" role="tab" aria-selected="false">Glossary</button>
+  </nav>
+
+  <main>
+    <section id="decode" class="tab-panel active">
+      <label for="spec-input" class="field-label">Paste spec text from a product page</label>
+      <textarea id="spec-input" placeholder="e.g. 800-fill power goose down, 20D ripstop shell, 10,000mm waterproof / 15,000g/m² breathable, DWR coating"></textarea>
+      <button id="decode-btn" class="primary-btn">Decode it</button>
+
+      <div id="highlighted-output" class="highlighted-output" hidden></div>
+
+      <div id="results-list" class="results-list"></div>
+    </section>
+
+    <section id="glossary" class="tab-panel">
+      <label for="glossary-search" class="field-label">Search the glossary</label>
+      <input id="glossary-search" type="search" placeholder="Search terms (e.g. ripstop, Gore-Tex)...">
+      <div id="glossary-list" class="glossary-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
