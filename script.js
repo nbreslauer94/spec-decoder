@@ -2,38 +2,74 @@ let glossary = [];
 
 const SCALE_LABELS = ["Basic", "Good", "Great", "Excellent"];
 
-const RATING_RULES = {
-  fillPower: (value) => {
-    if (value < 550) return 0;
-    if (value < 650) return 1;
-    if (value < 800) return 2;
-    return 3;
-  },
-  waterproof: (value) => {
-    if (value < 5000) return 0;
-    if (value < 10000) return 1;
-    if (value < 20000) return 2;
-    return 3;
-  },
-  breathability: (value) => {
-    if (value < 10000) return 0;
-    if (value < 15000) return 1;
-    if (value < 20000) return 2;
-    return 3;
-  },
-  denier: (value) => {
-    if (value < 10) return 0;
-    if (value < 20) return 1;
-    if (value < 40) return 2;
-    return 3;
-  },
-  rvalue: (value) => {
-    if (value < 2) return 0;
-    if (value < 4) return 1;
-    if (value < 5.5) return 2;
-    return 3;
-  }
+// Each ratingType has two ascending boundary values, splitting it into four
+// bands (Basic / Good / Great / Excellent). `unit` is just for display.
+const RATING_SCALES = {
+  fillPower: { unit: "fp", bounds: [550, 650, 800] },
+  waterproof: { unit: "mm", bounds: [5000, 10000, 20000] },
+  breathability: { unit: "g/m²", bounds: [10000, 15000, 20000] },
+  denier: { unit: "D", bounds: [10, 20, 40] },
+  rvalue: { unit: "", bounds: [2, 4, 5.5] }
 };
+
+function rateValue(ratingType, value) {
+  const scale = RATING_SCALES[ratingType];
+  if (!scale) return null;
+  const [b0, b1, b2] = scale.bounds;
+  if (value < b0) return 0;
+  if (value < b1) return 1;
+  if (value < b2) return 2;
+  return 3;
+}
+
+function formatBound(n) {
+  return n >= 1000 ? n.toLocaleString() : String(n);
+}
+
+function scaleRangeLabels(ratingType) {
+  const scale = RATING_SCALES[ratingType];
+  if (!scale) return null;
+  const [b0, b1, b2] = scale.bounds;
+  const u = scale.unit;
+  return [
+    `<${formatBound(b0)}${u}`,
+    `${formatBound(b0)}–${formatBound(b1)}${u}`,
+    `${formatBound(b1)}–${formatBound(b2)}${u}`,
+    `${formatBound(b2)}+${u}`
+  ];
+}
+
+function scaleLegendHtml(ratingType) {
+  const labels = scaleRangeLabels(ratingType);
+  if (!labels) return "";
+  const cells = SCALE_LABELS.map(
+    (level, i) => `
+      <div class="scale-cell">
+        <div class="scale-dot level-${i}"></div>
+        <div class="scale-level">${level}</div>
+        <div class="scale-range">${escapeHtml(labels[i])}</div>
+      </div>
+    `
+  ).join("");
+  return `<div class="scale-legend">${cells}</div>`;
+}
+
+function practicalTakeHtml(entry) {
+  if (!entry.goodFor && !entry.watchOutFor) return "";
+  const goodFor = entry.goodFor
+    ? `<p class="good-for"><strong>Good for:</strong> ${escapeHtml(entry.goodFor)}</p>`
+    : "";
+  const watchOutFor = entry.watchOutFor
+    ? `<p class="watch-out"><strong>Watch out for:</strong> ${escapeHtml(entry.watchOutFor)}</p>`
+    : "";
+  return `
+    <div class="practical-take">
+      <p class="practical-label">Do you need this?</p>
+      ${goodFor}
+      ${watchOutFor}
+    </div>
+  `;
+}
 
 // Words too generic/common in everyday English to safely fuzzy-match on their own.
 const FUZZY_STOPWORDS = new Set([
@@ -204,11 +240,10 @@ function renderHighlighted(text, matches) {
 
 function ratingBarHtml(ratingType, numberCaptured) {
   if (!ratingType || numberCaptured == null) return "";
-  const rule = RATING_RULES[ratingType];
-  if (!rule) return "";
   const value = parseNumber(numberCaptured);
   if (Number.isNaN(value)) return "";
-  const level = rule(value);
+  const level = rateValue(ratingType, value);
+  if (level == null) return "";
   const segments = SCALE_LABELS.map((_, i) =>
     `<div class="segment ${i <= level ? "filled" : ""}"></div>`
   ).join("");
@@ -242,6 +277,7 @@ function renderResults(matches) {
         <p class="short-explain">${escapeHtml(entry.short)}</p>
         ${ratingBarHtml(entry.ratingType, m.numberCaptured)}
         <p class="full-explain">${escapeHtml(entry.explain)}</p>
+        ${practicalTakeHtml(entry)}
       </div>
     `;
   }
@@ -302,7 +338,9 @@ function renderGlossary(filter) {
         <div class="term-card">
           <h3>${escapeHtml(entry.term)}</h3>
           <p class="short-explain">${escapeHtml(entry.short)}</p>
+          ${scaleLegendHtml(entry.ratingType)}
           <p class="full-explain">${escapeHtml(entry.explain)}</p>
+          ${practicalTakeHtml(entry)}
         </div>
       `;
     }
@@ -331,6 +369,12 @@ function setupTabs() {
 async function init() {
   setupTabs();
   document.getElementById("decode-btn").addEventListener("click", decode);
+  document.getElementById("spec-input").addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      decode();
+    }
+  });
   document.getElementById("glossary-search").addEventListener("input", (e) => {
     renderGlossary(e.target.value);
   });

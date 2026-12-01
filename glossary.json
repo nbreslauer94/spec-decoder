@@ -7,7 +7,9 @@
     "pattern": "(\\d{3,4})[\\s-]*(?:fp\\b|fill[\\s-]?power)",
     "short": "How warm the down is for its weight.",
     "explain": "Fill power measures how much space an ounce of down fluffs up to fill. Higher numbers mean more trapped air, so more warmth per ounce. It does not tell you total warmth — that also depends on how much down is used.",
-    "ratingType": "fillPower"
+    "ratingType": "fillPower",
+    "goodFor": "Comparing the warmth-for-weight of two down jackets or sleeping bags of similar design.",
+    "watchOutFor": "A high fill-power number alone doesn't mean \"warm\" — a 900-fill jacket with very little down in it can be colder than a 650-fill jacket stuffed with more. Check the total fill weight too if it's listed."
   },
   {
     "id": "down-generic",
@@ -15,7 +17,9 @@
     "category": "Insulation",
     "aliases": ["goose down", "duck down", "down insulation"],
     "short": "Natural insulation from goose or duck feathers.",
-    "explain": "Down is extremely warm for its weight and packs down small, but it loses most of its warmth when wet and takes a long time to dry. Good for cold, dry conditions."
+    "explain": "Down is extremely warm for its weight and packs down small, but it loses most of its warmth when wet and takes a long time to dry. Good for cold, dry conditions.",
+    "goodFor": "Cold, dry trips (winter hiking, high-altitude camping) where you want maximum warmth for the least weight and bulk.",
+    "watchOutFor": "Trips with likely rain or high humidity — down clumps and stops insulating when it gets wet, and takes a long time to dry out in the field."
   },
   {
     "id": "synthetic-insulation",
@@ -23,7 +27,9 @@
     "category": "Insulation",
     "aliases": ["thermoball", "climashield", "synthetic fill"],
     "short": "Man-made insulation that still works wet.",
-    "explain": "Synthetic insulation (brands like PrimaLoft, Thermoball, Climashield) is heavier than down for the same warmth, but keeps insulating when damp and dries fast. Good for wet or humid conditions, or budget gear."
+    "explain": "Synthetic insulation (brands like PrimaLoft, Thermoball, Climashield) is heavier than down for the same warmth, but keeps insulating when damp and dries fast. Good for wet or humid conditions, or budget gear.",
+    "goodFor": "Damp climates, budget gear, or anything that might get soaked — rain jackets' liners, kids' gear, dog coats.",
+    "watchOutFor": "For the same warmth, it's bulkier and heavier to pack than down, so it's less ideal for multi-day backpacking where pack space and weight matter most."
   },
   {
     "id": "hydrophobic-down",
@@ -31,7 +37,9 @@
     "category": "Insulation",
     "aliases": ["hydrophobic down", "water-resistant down", "dwr down"],
     "short": "Down treated so it resists clumping when damp.",
-    "explain": "Regular down loses most of its warmth when wet because the clusters clump together. Hydrophobic down has a water-repellent treatment on each cluster, so it resists soaking up moisture, dries faster, and keeps insulating longer in damp conditions — though it still isn't as reliable when soaked as synthetic insulation."
+    "explain": "Regular down loses most of its warmth when wet because the clusters clump together. Hydrophobic down has a water-repellent treatment on each cluster, so it resists soaking up moisture, dries faster, and keeps insulating longer in damp conditions — though it still isn't as reliable when soaked as synthetic insulation.",
+    "goodFor": "3-season trips where you want down's warmth-to-weight but some insurance against morning condensation or light drizzle.",
+    "watchOutFor": "It's an improvement, not a fix — in a real downpour it'll still eventually wet out and lose warmth, just more slowly than untreated down."
   },
   {
     "id": "responsible-down-standard",
@@ -39,7 +47,9 @@
     "category": "Insulation",
     "aliases": ["responsible down standard", "rds certified", "rds down"],
     "short": "A certification that the down came from humanely-treated birds.",
-    "explain": "RDS is a certification label confirming the down in a product was traced back to farms that didn't force-feed birds or pull feathers from live animals. It's about how the down was sourced, not how warm or compressible it is."
+    "explain": "RDS is a certification label confirming the down in a product was traced back to farms that didn't force-feed birds or pull feathers from live animals. It's about how the down was sourced, not how warm or compressible it is.",
+    "goodFor": "Shoppers who care about the animal-welfare practices behind their gear's down supply chain.",
+    "watchOutFor": "It says nothing about warmth, weight, or durability — don't treat it as a performance spec, just an ethical-sourcing one."
   },
   {
     "id": "waterproof-rating",
@@ -49,7 +59,9 @@
     "pattern": "(\\d{1,3}[,.]?\\d{3})\\s*mm\\b",
     "short": "How much water pressure the fabric blocks before leaking.",
     "explain": "This number is a lab test: how many millimeters of water the fabric can hold before it starts to seep through. Higher means more waterproof. Rain gear usually starts around 5,000mm (light showers) up to 20,000mm+ (heavy, sustained rain).",
-    "ratingType": "waterproof"
+    "ratingType": "waterproof",
+    "goodFor": "Comparing how much sustained rain, or kneeling/sitting on wet ground, a fabric can handle before leaking.",
+    "watchOutFor": "A higher number looks better on paper, but seam taping and zipper design matter just as much in practice — a 20,000mm fabric with bad seams can still leak."
   },
   {
     "id": "waterproof-k-rating",
@@ -58,7 +70,9 @@
     "aliases": ["20k/20k", "10k/10k", "k rating"],
     "pattern": "(\\d{1,2})\\s*[kK]\\s*/\\s*(\\d{1,2})\\s*[kK]",
     "short": "Shorthand for waterproofing and breathability together.",
-    "explain": "Written like \"20K/20K\", the first number is waterproofing (in thousands of mm) and the second is breathability (in thousands of g/m² per 24 hours). Bigger numbers on both sides are better; 10K/10K is entry-level, 20K/20K+ is serious all-day performance."
+    "explain": "Written like \"20K/20K\", the first number is waterproofing (in thousands of mm) and the second is breathability (in thousands of g/m² per 24 hours). Bigger numbers on both sides are better; 10K/10K is entry-level, 20K/20K+ is serious all-day performance.",
+    "goodFor": "A quick side-by-side glance at a jacket's weather protection vs. sweat management, in one shorthand number.",
+    "watchOutFor": "Lab numbers don't always match real-world feel — a jacket can be technically breathable on paper and still feel clammy during hard uphill effort."
   },
   {
     "id": "breathability",
@@ -68,7 +82,9 @@
     "pattern": "(\\d{1,2}[,.]?\\d{3})\\s*g\\s*/\\s*m(?:2|²)",
     "short": "How well the fabric lets out sweat vapor.",
     "explain": "This measures how many grams of water vapor can pass through a square meter of fabric in 24 hours. Higher means it breathes better, so you stay less sweaty and clammy during hard effort like uphill hiking. 5,000-10,000 is basic, 15,000-20,000 is good for active use, 20,000+ is excellent.",
-    "ratingType": "breathability"
+    "ratingType": "breathability",
+    "goodFor": "High-output activities like uphill hiking, ski touring, or trail running, where you'll sweat heavily inside the shell.",
+    "watchOutFor": "No waterproof/breathable fabric breathes as well as having no jacket at all — on intense efforts you may still want to vent (pit zips, unzip the front) rather than relying on the fabric alone."
   },
   {
     "id": "dwr",
@@ -76,7 +92,9 @@
     "category": "Waterproofing",
     "aliases": ["dwr", "durable water repellent", "water repellent coating"],
     "short": "A coating that makes water bead up and roll off.",
-    "explain": "DWR is a surface treatment, not the waterproof layer itself. It makes rain bead up so the outer fabric doesn't soak through and get heavy (\"wetting out\"). It wears off over time with use and washing, and needs to be reapplied to keep working well."
+    "explain": "DWR is a surface treatment, not the waterproof layer itself. It makes rain bead up so the outer fabric doesn't soak through and get heavy (\"wetting out\"). It wears off over time with use and washing, and needs to be reapplied to keep working well.",
+    "goodFor": "Everyday light rain and drizzle protection, and keeping the outer fabric from soaking up water and feeling heavy.",
+    "watchOutFor": "It wears off with use, dirt, and washing — if water stops beading and starts soaking into the fabric (\"wetting out\"), it's time to reapply a DWR treatment, even if the waterproof layer underneath is still fine."
   },
   {
     "id": "denier",
@@ -86,7 +104,9 @@
     "pattern": "(\\d{1,3})\\s*[dD]\\b",
     "short": "How thick\/tough the fabric threads are.",
     "explain": "Denier measures the thickness of the individual threads in the fabric. Higher denier means thicker threads, which usually means tougher and more durable but heavier. Lower denier (like 7D-20D) is light and packable but more delicate; higher (40D-70D+) resists abrasion better.",
-    "ratingType": "denier"
+    "ratingType": "denier",
+    "goodFor": "Choosing between a lighter, more packable version of gear and a heavier, tougher one for the same category — e.g. an ultralight tent floor vs. a rugged one.",
+    "watchOutFor": "Higher denier isn't automatically \"better\" — a heavy, bombproof fabric you never want to carry defeats the purpose on a long backpacking trip. Match it to how rough you'll actually be on the gear."
   },
   {
     "id": "ripstop",
@@ -94,7 +114,9 @@
     "category": "Fabrics",
     "aliases": ["ripstop", "rip-stop"],
     "short": "A weave that stops small tears from spreading.",
-    "explain": "Ripstop fabric has reinforcing threads woven in a grid pattern (you can sometimes see the little squares). If the fabric gets nicked or torn, the tear is much less likely to spread, even though the fabric itself isn't necessarily thicker."
+    "explain": "Ripstop fabric has reinforcing threads woven in a grid pattern (you can sometimes see the little squares). If the fabric gets nicked or torn, the tear is much less likely to spread, even though the fabric itself isn't necessarily thicker.",
+    "goodFor": "Gear that'll brush against rocks, branches, or rough ground — tents, packs, and shells where a small snag shouldn't become a big tear.",
+    "watchOutFor": "It resists tears from spreading, not punctures or abrasion — a sharp rock can still poke a hole, ripstop just keeps that hole from growing into a long rip."
   },
   {
     "id": "merino-wool",
@@ -102,7 +124,9 @@
     "category": "Fabrics",
     "aliases": ["merino wool", "merino"],
     "short": "A soft natural wool that resists odor and regulates temperature.",
-    "explain": "Merino wool is a finer, softer sheep's wool common in base layers and socks. It wicks sweat, keeps you warm even when damp, and resists building up odor on multi-day trips better than most synthetics — though it costs more and dries slower."
+    "explain": "Merino wool is a finer, softer sheep's wool common in base layers and socks. It wicks sweat, keeps you warm even when damp, and resists building up odor on multi-day trips better than most synthetics — though it costs more and dries slower.",
+    "goodFor": "Multi-day trips where you can't do laundry — it resists odor far longer than synthetic base layers, and stays comfortable across a range of temps.",
+    "watchOutFor": "It's pricier, dries slower than synthetics once it's actually soaked, and some people find wool itchy even in fine merino form — worth trying one on if you're sensitive to that."
   },
   {
     "id": "gore-tex",
@@ -110,7 +134,9 @@
     "category": "Membranes & Brands",
     "aliases": ["gore-tex", "goretex", "gore tex"],
     "short": "A well-known waterproof, breathable membrane brand.",
-    "explain": "Gore-Tex is a thin membrane laminated inside a jacket or shoe that blocks liquid water but lets water vapor escape. It's a trusted, premium option found on jackets, pants, and boots alike."
+    "explain": "Gore-Tex is a thin membrane laminated inside a jacket or shoe that blocks liquid water but lets water vapor escape. It's a trusted, premium option found on jackets, pants, and boots alike.",
+    "goodFor": "All-around rain and wet-weather protection across jackets, pants, and boots, when you want a dependable, well-tested waterproof barrier.",
+    "watchOutFor": "In footwear especially, a waterproof membrane also blocks your foot's sweat from escaping, so your feet can end up damp from the inside on hot days even though no rain got in."
   },
   {
     "id": "gore-tex-pro",
@@ -118,7 +144,9 @@
     "category": "Membranes & Brands",
     "aliases": ["gore-tex pro", "goretex pro", "gore tex pro"],
     "short": "The toughest, most breathable Gore-Tex tier.",
-    "explain": "Gore-Tex Pro is the top tier of Gore-Tex, built with a tougher inner backer and tuned for heavy, sustained use in rough conditions — mountaineering and ski touring rather than casual day hikes. It costs more but holds up to more abuse."
+    "explain": "Gore-Tex Pro is the top tier of Gore-Tex, built with a tougher inner backer and tuned for heavy, sustained use in rough conditions — mountaineering and ski touring rather than casual day hikes. It costs more but holds up to more abuse.",
+    "goodFor": "Serious, repeated abuse — mountaineering, ski touring, guiding — where you need a shell that can take years of hard use.",
+    "watchOutFor": "It's overkill (and overpriced) for casual day hikes or travel; a standard Gore-Tex or 2.5-layer shell will do the job for less money and weight."
   },
   {
     "id": "gore-tex-paclite",
@@ -126,7 +154,9 @@
     "category": "Membranes & Brands",
     "aliases": ["gore-tex paclite", "goretex paclite", "gore tex paclite"],
     "short": "A lighter, more packable, budget-friendly Gore-Tex.",
-    "explain": "Paclite swaps Gore-Tex's usual soft inner liner for a thin sprayed-on coating, shaving weight and pack size at the cost of some durability and interior comfort. Good for an emergency shell you throw in your pack."
+    "explain": "Paclite swaps Gore-Tex's usual soft inner liner for a thin sprayed-on coating, shaving weight and pack size at the cost of some durability and interior comfort. Good for an emergency shell you throw in your pack.",
+    "goodFor": "A \"just in case\" rain shell you want to carry without really feeling its weight — day hikes, travel, or a backup layer.",
+    "watchOutFor": "The thinner interior liner can feel a bit clammy and less durable over the long run than pricier Gore-Tex versions — not the best pick as your only, everyday rain jacket."
   },
   {
     "id": "gore-tex-infinium",
@@ -134,7 +164,9 @@
     "category": "Membranes & Brands",
     "aliases": ["gore-tex infinium", "goretex infinium", "gore tex infinium", "infinium"],
     "short": "Windproof and water-resistant, but not fully waterproof.",
-    "explain": "Gore-Tex Infinium is a separate line from regular Gore-Tex — it blocks wind and resists light moisture while breathing very well, but it isn't meant to handle sustained rain. Think windproof softshells and cold-weather midlayers, not rain jackets."
+    "explain": "Gore-Tex Infinium is a separate line from regular Gore-Tex — it blocks wind and resists light moisture while breathing very well, but it isn't meant to handle sustained rain. Think windproof softshells and cold-weather midlayers, not rain jackets.",
+    "goodFor": "Cold, dry, windy days where you want a breathable wind block, like a midlayer or softshell for winter activity.",
+    "watchOutFor": "It will not keep you dry in real rain — if the forecast includes actual rainfall, this is the wrong fabric to rely on."
   },
   {
     "id": "event",
@@ -142,7 +174,9 @@
     "category": "Membranes & Brands",
     "aliases": ["event fabric", "event membrane"],
     "short": "A waterproof, breathable membrane competing with Gore-Tex.",
-    "explain": "eVent is another waterproof/breathable membrane technology, often praised for breathing a bit better during hard aerobic effort than some Gore-Tex versions, though it can be less common and pricier."
+    "explain": "eVent is another waterproof/breathable membrane technology, often praised for breathing a bit better during hard aerobic effort than some Gore-Tex versions, though it can be less common and pricier.",
+    "goodFor": "Aerobic, high-output activities (fast hiking, climbing) where you want waterproofing but breathe harder than average.",
+    "watchOutFor": "It's less common than Gore-Tex, so selection and availability of eVent gear is more limited, and it can run pricier for similar performance."
   },
   {
     "id": "polartec",
@@ -150,7 +184,9 @@
     "category": "Membranes & Brands",
     "aliases": ["polartec", "polartec alpha", "polartec power grid", "polartec power stretch", "polartec thermal pro"],
     "short": "A fabric brand covering fleece, stretch, and insulation types.",
-    "explain": "Polartec makes many different fabrics under one name, so check which type: \"Alpha\" is a breathable active insulation for aerobic activity, \"Power Stretch\" and \"Power Grid\" are stretchy grid-fleece layers, and \"Thermal Pro\" is a warm, fuzzy fleece."
+    "explain": "Polartec makes many different fabrics under one name, so check which type: \"Alpha\" is a breathable active insulation for aerobic activity, \"Power Stretch\" and \"Power Grid\" are stretchy grid-fleece layers, and \"Thermal Pro\" is a warm, fuzzy fleece.",
+    "goodFor": "Active layering — picking the right Polartec type matters: Alpha for aerobic insulation, Power Grid/Stretch for a breathable midlayer, Thermal Pro for pure warmth.",
+    "watchOutFor": "Because \"Polartec\" covers many different fabrics, don't assume one Polartec product behaves like another — check which specific type it is before assuming it fits your use case."
   },
   {
     "id": "neoshell",
@@ -158,7 +194,9 @@
     "category": "Membranes & Brands",
     "aliases": ["neoshell", "neo shell"],
     "short": "A waterproof fabric built to breathe unusually well during hard effort.",
-    "explain": "NeoShell is a waterproof membrane from Polartec designed to breathe noticeably better than many traditional waterproof fabrics during high-output activity like climbing or fast hiking, while still holding a solid waterproof rating."
+    "explain": "NeoShell is a waterproof membrane from Polartec designed to breathe noticeably better than many traditional waterproof fabrics during high-output activity like climbing or fast hiking, while still holding a solid waterproof rating.",
+    "goodFor": "High-output winter activities (ski touring, ice climbing, fast-paced hiking) where you sweat heavily but still need real waterproofing.",
+    "watchOutFor": "It's less common than Gore-Tex, so fewer jacket options exist, and it tends to run on the pricier end."
   },
   {
     "id": "primaloft",
@@ -166,7 +204,9 @@
     "category": "Membranes & Brands",
     "aliases": ["primaloft", "primaloft gold", "primaloft silver", "primaloft black"],
     "short": "A popular synthetic insulation brand.",
-    "explain": "PrimaLoft is synthetic insulation that mimics down's warmth and compressibility while still insulating when wet. \"Gold\" is the warmest/highest-end tier, \"Silver\" is a mid-tier balance of warmth and cost, \"Black\" is often used for tougher, more water-resistant applications."
+    "explain": "PrimaLoft is synthetic insulation that mimics down's warmth and compressibility while still insulating when wet. \"Gold\" is the warmest/highest-end tier, \"Silver\" is a mid-tier balance of warmth and cost, \"Black\" is often used for tougher, more water-resistant applications.",
+    "goodFor": "Insulated jackets and gloves for damp or unpredictable weather, or anyone who wants down-like warmth without worrying about it getting wet.",
+    "watchOutFor": "For the same warmth, it packs down larger and weighs a bit more than down — less ideal if minimizing pack weight and size is your top priority."
   },
   {
     "id": "thinsulate",
@@ -174,7 +214,9 @@
     "category": "Membranes & Brands",
     "aliases": ["thinsulate"],
     "short": "3M's thin synthetic insulation, popular in gloves and boots.",
-    "explain": "Thinsulate is a synthetic insulation made of very fine fibers that trap warm air without much bulk, adding warmth without making gloves, boots, or jackets feel thick. Like other synthetics, it keeps working even if it gets damp."
+    "explain": "Thinsulate is a synthetic insulation made of very fine fibers that trap warm air without much bulk, adding warmth without making gloves, boots, or jackets feel thick. Like other synthetics, it keeps working even if it gets damp.",
+    "goodFor": "Gloves, boots, and work wear where you want real warmth without bulk restricting movement or fit.",
+    "watchOutFor": "It's generally less warm for its weight than premium synthetics like PrimaLoft in jackets, so it's more common — and better suited — to gloves, boots, and footwear than as a main jacket insulation."
   },
   {
     "id": "h2no",
@@ -182,7 +224,9 @@
     "category": "Membranes & Brands",
     "aliases": ["h2no", "h2no performance standard"],
     "short": "Patagonia's in-house waterproof/breathable fabric system.",
-    "explain": "H2No is Patagonia's own waterproof, breathable fabric (not an outside brand's membrane), usually paired with a PFC-free DWR coating. It comes in 2-layer, 2.5-layer, and 3-layer versions — more layers generally means more durable and breathable, but heavier and pricier."
+    "explain": "H2No is Patagonia's own waterproof, breathable fabric (not an outside brand's membrane), usually paired with a PFC-free DWR coating. It comes in 2-layer, 2.5-layer, and 3-layer versions — more layers generally means more durable and breathable, but heavier and pricier.",
+    "goodFor": "Patagonia jackets and pants where you want solid waterproofing without paying for a name-brand membrane like Gore-Tex.",
+    "watchOutFor": "Performance varies by how many layers (2L/2.5L/3L) are used — check which version a specific product uses if breathability or durability matters to you, since \"H2No\" alone doesn't tell you that."
   },
   {
     "id": "futurelight",
@@ -190,7 +234,9 @@
     "category": "Membranes & Brands",
     "aliases": ["futurelight"],
     "short": "The North Face's waterproof, highly breathable membrane.",
-    "explain": "FUTURELIGHT is The North Face's waterproof/breathable membrane, built with a nanofiber spinning process that leaves it stretchier and more breathable than many older membranes, while still blocking rain."
+    "explain": "FUTURELIGHT is The North Face's waterproof/breathable membrane, built with a nanofiber spinning process that leaves it stretchier and more breathable than many older membranes, while still blocking rain.",
+    "goodFor": "The North Face jackets, pants, and even shoes where you want strong breathability alongside waterproofing.",
+    "watchOutFor": "It's a newer technology than Gore-Tex, so there's less long-term, real-world durability track record — check reviews if longevity under heavy use matters to you."
   },
   {
     "id": "outdry-extreme",
@@ -198,7 +244,9 @@
     "category": "Membranes & Brands",
     "aliases": ["outdry extreme", "outdry ex"],
     "short": "Columbia's membrane worn on the outside of the jacket.",
-    "explain": "Most waterproof jackets hide their membrane between fabric layers, which can still \"wet out\" (soak and feel heavy) on the outer face. OutDry Extreme puts the waterproof membrane on the outside instead, so the surface itself can't soak up water — it just beads and rolls off."
+    "explain": "Most waterproof jackets hide their membrane between fabric layers, which can still \"wet out\" (soak and feel heavy) on the outer face. OutDry Extreme puts the waterproof membrane on the outside instead, so the surface itself can't soak up water — it just beads and rolls off.",
+    "goodFor": "Wet, sloppy conditions where you're sick of a jacket's face fabric soaking up water and feeling heavy (\"wetting out\").",
+    "watchOutFor": "The membrane-on-the-outside design can feel stiffer against abrasion (packs, branches) than a traditional fabric-faced shell, and the finish can show scuffs more visibly."
   },
   {
     "id": "omni-tech",
@@ -206,7 +254,9 @@
     "category": "Membranes & Brands",
     "aliases": ["omni-tech", "omnitech"],
     "short": "Columbia's everyday waterproof/breathable fabric.",
-    "explain": "Omni-Tech is Columbia's standard waterproof-breathable fabric line, used across many of their more affordable rain jackets — it pulls sweat vapor away from your skin while blocking rain from outside."
+    "explain": "Omni-Tech is Columbia's standard waterproof-breathable fabric line, used across many of their more affordable rain jackets — it pulls sweat vapor away from your skin while blocking rain from outside.",
+    "goodFor": "Budget-friendly rain protection for everyday hiking and casual outdoor use.",
+    "watchOutFor": "It generally isn't as breathable or long-lasting as premium membranes like Gore-Tex — fine for casual use, less ideal for hard, sweaty efforts."
   },
   {
     "id": "omni-heat",
@@ -214,7 +264,9 @@
     "category": "Membranes & Brands",
     "aliases": ["omni-heat", "omniheat"],
     "short": "A warmth-boosting lining with tiny dots that reflect body heat.",
-    "explain": "Omni-Heat is a lining printed with small silver dots (similar idea to an emergency blanket) that reflect some of your body heat back toward you, while gaps between the dots still let sweat vapor escape. It's about added warmth, not waterproofing."
+    "explain": "Omni-Heat is a lining printed with small silver dots (similar idea to an emergency blanket) that reflect some of your body heat back toward you, while gaps between the dots still let sweat vapor escape. It's about added warmth, not waterproofing.",
+    "goodFor": "Cold-weather layers (jackets, boots, gloves) where you want a warmth boost without adding bulk.",
+    "watchOutFor": "It adds warmth, not waterproofing or breathability on its own — don't confuse it with a rain-protection feature."
   },
   {
     "id": "pertex-quantum",
@@ -222,7 +274,9 @@
     "category": "Membranes & Brands",
     "aliases": ["pertex quantum"],
     "short": "A lightweight, tightly-woven nylon that holds in down or synthetic fill.",
-    "explain": "Pertex Quantum is a light, softly-woven fabric used as the outer shell of down jackets and sleeping bags. It isn't meant to be waterproof — its job is to let the insulation underneath fully loft up while resisting wind and light moisture."
+    "explain": "Pertex Quantum is a light, softly-woven fabric used as the outer shell of down jackets and sleeping bags. It isn't meant to be waterproof — its job is to let the insulation underneath fully loft up while resisting wind and light moisture.",
+    "goodFor": "Ultralight down jackets and sleeping bags where you want the insulation to loft up fully without added weight.",
+    "watchOutFor": "It's not waterproof — don't expect a Pertex Quantum-shelled jacket to handle real rain; it's built for dry cold, not wet weather."
   },
   {
     "id": "pertex-shield",
@@ -230,7 +284,9 @@
     "category": "Membranes & Brands",
     "aliases": ["pertex shield"],
     "short": "A lightweight waterproof, breathable fabric for rain shells.",
-    "explain": "Pertex Shield is a waterproof/breathable membrane fabric (competing with Gore-Tex and similar), built in layers for a shell that keeps rain out while staying light and breathable."
+    "explain": "Pertex Shield is a waterproof/breathable membrane fabric (competing with Gore-Tex and similar), built in layers for a shell that keeps rain out while staying light and breathable.",
+    "goodFor": "Lightweight rain shells for backpacking where shaving grams matters.",
+    "watchOutFor": "Being lighter sometimes means a bit less rugged — check the denier of the face fabric if you expect to bushwhack or scramble over rock in it."
   },
   {
     "id": "cordura",
@@ -238,7 +294,9 @@
     "category": "Membranes & Brands",
     "aliases": ["cordura"],
     "short": "A tough, abrasion-resistant nylon fabric brand.",
-    "explain": "Cordura is a brand of hard-wearing nylon fabric known for resisting scuffs and scrapes better than plain nylon of the same weight. It shows up on backpacks, boots, and gear bottoms — the parts that take the most abuse. It's not waterproof by itself and needs a coating for that."
+    "explain": "Cordura is a brand of hard-wearing nylon fabric known for resisting scuffs and scrapes better than plain nylon of the same weight. It shows up on backpacks, boots, and gear bottoms — the parts that take the most abuse. It's not waterproof by itself and needs a coating for that.",
+    "goodFor": "The high-wear zones of packs, boots, and bags — bottoms, corners, straps — where scuffing and abrasion are the main threat.",
+    "watchOutFor": "It's not waterproof by itself, and it adds cost and weight versus plain nylon of the same denier — worth it where durability matters, less so where it doesn't."
   },
   {
     "id": "dyneema-composite-fabric",
@@ -246,7 +304,9 @@
     "category": "Membranes & Brands",
     "aliases": ["dyneema composite fabric", "dcf", "cuben fiber", "dyneema"],
     "short": "An extremely light, waterproof, very strong laminated fabric (formerly Cuben Fiber).",
-    "explain": "DCF (once known as Cuben Fiber) is a non-woven laminate — crisscrossed ultra-strong fibers sandwiched in thin plastic film — used for ultralight backpacks, tents, and stuff sacks. It's naturally waterproof and very strong for its weight, but expensive and less forgiving of abrasion than woven nylon."
+    "explain": "DCF (once known as Cuben Fiber) is a non-woven laminate — crisscrossed ultra-strong fibers sandwiched in thin plastic film — used for ultralight backpacks, tents, and stuff sacks. It's naturally waterproof and very strong for its weight, but expensive and less forgiving of abrasion than woven nylon.",
+    "goodFor": "Ultralight backpacking or thru-hiking gear (packs, tents, stuff sacks) where every gram counts and you want guaranteed waterproofness.",
+    "watchOutFor": "It's expensive, and while strong against tearing, it doesn't resist abrasion as gracefully as woven nylon — rubbing against rock or sand over time can wear through the laminate faster than you'd expect."
   },
   {
     "id": "x-pac",
@@ -254,7 +314,9 @@
     "category": "Membranes & Brands",
     "aliases": ["x-pac", "xpac"],
     "short": "A layered, laminated fabric used in durable, lightly waterproof packs.",
-    "explain": "X-Pac is a laminated fabric made of several thin layers (a face fabric, a waterproof film, and a backing) bonded together, giving it light weight, decent waterproofness, and good shape-holding structure. It's a common alternative to Dyneema Composite Fabric on packs that want more abrasion resistance."
+    "explain": "X-Pac is a laminated fabric made of several thin layers (a face fabric, a waterproof film, and a backing) bonded together, giving it light weight, decent waterproofness, and good shape-holding structure. It's a common alternative to Dyneema Composite Fabric on packs that want more abrasion resistance.",
+    "goodFor": "Packs that want some of DCF's light weight and waterproofness, but with sturdier abrasion resistance and a lower price.",
+    "watchOutFor": "It's heavier than Dyneema Composite Fabric for the same waterproofness and strength, so dedicated ultralight thru-hikers often still prefer DCF despite the cost."
   },
   {
     "id": "vibram",
@@ -262,7 +324,9 @@
     "category": "Footwear",
     "aliases": ["vibram", "vibram sole", "vibram megagrip"],
     "short": "A well-known rubber sole brand built for grip and durability.",
-    "explain": "Vibram makes rubber outsoles found on many hiking boots and shoes, known for reliable grip on wet rock, mud, and uneven terrain. \"Megagrip\" is one of their higher-traction rubber compounds, often seen on boots meant for scrambling or technical terrain."
+    "explain": "Vibram makes rubber outsoles found on many hiking boots and shoes, known for reliable grip on wet rock, mud, and uneven terrain. \"Megagrip\" is one of their higher-traction rubber compounds, often seen on boots meant for scrambling or technical terrain.",
+    "goodFor": "Hiking boots and shoes where reliable grip on wet rock, mud, or loose terrain matters most.",
+    "watchOutFor": "A grippier, more aggressive Vibram sole often means a stiffer, heavier shoe — great for rugged trails, overkill (and less comfortable) for a casual walk on pavement."
   },
   {
     "id": "r-value",
@@ -272,7 +336,9 @@
     "pattern": "r[\\s-]?value\\s*(?:of)?\\s*:?\\s*(\\d+(?:\\.\\d+)?)",
     "short": "How well a sleeping pad insulates you from the cold ground.",
     "explain": "R-value measures how well a sleeping pad blocks cold from the ground beneath you — higher means warmer. Roughly: under 2 is fine for warm-weather trips, 2-4 covers 3-season use, and 5.5+ is meant for winter camping. R-values of stacked pads simply add together.",
-    "ratingType": "rvalue"
+    "ratingType": "rvalue",
+    "goodFor": "Matching a sleeping pad to the season — check this number before assuming any pad will keep you warm enough.",
+    "watchOutFor": "A warm sleeping bag paired with a low-R-value pad can still leave you cold from the ground up — the pad's R-value matters just as much as the bag's temperature rating."
   },
   {
     "id": "freestanding-tent",
@@ -280,7 +346,9 @@
     "category": "Sleep Systems & Shelter",
     "aliases": ["freestanding tent", "freestanding"],
     "short": "A tent that holds its shape on poles alone, no staking required to stand up.",
-    "explain": "A freestanding tent uses its own pole structure to hold its shape, so you can set it up (and even pick it up and move it) without staking it down — handy on rocky or sandy ground. It still needs stakes for real wind resistance, just not to stand up at all."
+    "explain": "A freestanding tent uses its own pole structure to hold its shape, so you can set it up (and even pick it up and move it) without staking it down — handy on rocky or sandy ground. It still needs stakes for real wind resistance, just not to stand up at all.",
+    "goodFor": "Camping on rock slabs, sand, platforms, or anywhere stakes don't hold well, since you can pitch it without staking into the ground.",
+    "watchOutFor": "Freestanding doesn't mean storm-proof — you still need to stake it (and guy it out) for real wind and rain resistance, especially above treeline."
   },
   {
     "id": "tent-wall-construction",
@@ -288,6 +356,8 @@
     "category": "Sleep Systems & Shelter",
     "aliases": ["double-wall tent", "single-wall tent", "double wall tent", "single wall tent"],
     "short": "Whether the tent has a separate inner tent plus rainfly, or just one layer.",
-    "explain": "Double-wall tents have a separate breathable inner tent plus a waterproof outer rainfly, with an air gap between them that helps reduce condensation. Single-wall tents use one waterproof-breathable layer to save weight, but tend to collect more condensation inside, especially in humid or still air."
+    "explain": "Double-wall tents have a separate breathable inner tent plus a waterproof outer rainfly, with an air gap between them that helps reduce condensation. Single-wall tents use one waterproof-breathable layer to save weight, but tend to collect more condensation inside, especially in humid or still air.",
+    "goodFor": "Double-wall: most 3-season camping where you want less condensation and more comfort. Single-wall: fast-and-light missions (alpine climbing) where shaving weight matters more than a dry interior.",
+    "watchOutFor": "Single-wall tents can leave you waking up to a damp interior from condensation, especially in humid air or still conditions — not ideal for casual car camping where comfort matters more than grams saved."
   }
 ]

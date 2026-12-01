@@ -8,6 +8,7 @@
   --accent-dark: #22513a;
   --border: #e0ddd5;
   --mark-bg: #d9f0c8;
+  --warn: #a15c00;
 }
 
 * {
@@ -148,6 +149,68 @@ textarea {
   margin: 0.3rem 0;
 }
 
+.scale-legend {
+  display: flex;
+  gap: 6px;
+  margin: 0.5rem 0 0.4rem;
+}
+
+.scale-cell {
+  flex: 1;
+  text-align: center;
+}
+
+.scale-dot {
+  height: 6px;
+  border-radius: 3px;
+  margin-bottom: 4px;
+  background: var(--accent);
+}
+
+.scale-dot.level-0 { opacity: 0.3; }
+.scale-dot.level-1 { opacity: 0.55; }
+.scale-dot.level-2 { opacity: 0.8; }
+.scale-dot.level-3 { opacity: 1; }
+
+.scale-level {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--accent-dark);
+}
+
+.scale-range {
+  font-size: 0.65rem;
+  color: var(--muted);
+}
+
+.practical-take {
+  margin-top: 0.7rem;
+  padding-top: 0.6rem;
+  border-top: 1px dashed var(--border);
+}
+
+.practical-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin: 0 0 0.35rem;
+}
+
+.good-for,
+.watch-out {
+  font-size: 0.85rem;
+  margin: 0.3rem 0;
+}
+
+.good-for strong {
+  color: var(--accent-dark);
+}
+
+.watch-out strong {
+  color: var(--warn);
+}
+
 .results-list {
   margin-top: 1rem;
   display: flex;
@@ -243,5 +306,6 @@ textarea {
     --accent-dark: #86d9ab;
     --border: #2d322c;
     --mark-bg: #2f4a2f;
+    --warn: #e0a94f;
   }
 }
