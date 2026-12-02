@@ -9,17 +9,24 @@ const RATING_SCALES = {
   waterproof: { unit: "mm", bounds: [5000, 10000, 20000] },
   breathability: { unit: "g/m²", bounds: [10000, 15000, 20000] },
   denier: { unit: "D", bounds: [10, 20, 40] },
-  rvalue: { unit: "", bounds: [2, 4, 5.5] }
+  rvalue: { unit: "", bounds: [2, 4, 5.5] },
+  upf: { unit: "", bounds: [15, 30, 50] },
+  lumens: { unit: "lm", bounds: [100, 300, 600] },
+  beamDistance: { unit: "m", bounds: [30, 80, 150] },
+  // Smaller micron = finer filtration = better, so this scale is inverted.
+  micron: { unit: "µ", bounds: [0.2, 1, 4], invert: true }
 };
 
 function rateValue(ratingType, value) {
   const scale = RATING_SCALES[ratingType];
   if (!scale) return null;
   const [b0, b1, b2] = scale.bounds;
-  if (value < b0) return 0;
-  if (value < b1) return 1;
-  if (value < b2) return 2;
-  return 3;
+  let level;
+  if (value < b0) level = 0;
+  else if (value < b1) level = 1;
+  else if (value < b2) level = 2;
+  else level = 3;
+  return scale.invert ? 3 - level : level;
 }
 
 function formatBound(n) {
@@ -31,12 +38,13 @@ function scaleRangeLabels(ratingType) {
   if (!scale) return null;
   const [b0, b1, b2] = scale.bounds;
   const u = scale.unit;
-  return [
+  const raw = [
     `<${formatBound(b0)}${u}`,
     `${formatBound(b0)}–${formatBound(b1)}${u}`,
     `${formatBound(b1)}–${formatBound(b2)}${u}`,
     `${formatBound(b2)}+${u}`
   ];
+  return scale.invert ? [raw[3], raw[2], raw[1], raw[0]] : raw;
 }
 
 function scaleLegendHtml(ratingType) {
@@ -80,7 +88,28 @@ const FUZZY_STOPWORDS = new Set([
   "black", "grid", "alpha", "stretch", "thermal", "pro", "active", "extreme",
   "tex", "wall", "walls", "down", "fill", "durable", "repellent", "membrane",
   "membranes", "brand", "brands", "insulation", "breathable", "breathability",
-  "waterproof", "synthetic"
+  "waterproof", "synthetic",
+  // Added for the footwear / backpack / apparel / trail-accessories expansion —
+  // common English words that would otherwise false-fuzzy-match unrelated text.
+  "mesh", "foam", "plate", "drop", "height", "upper", "insole", "footbed",
+  "collar", "tongue", "counter", "socks", "shoes", "boots", "running", "trail",
+  "hiking", "pack", "packs", "frame", "frames", "closure", "closures", "strap",
+  "straps", "chain", "chains", "system", "systems", "output", "volume",
+  "length", "distance", "sleeve", "sleeves", "basket", "baskets", "lock",
+  "locks", "spray", "scale", "regulated", "high", "wire", "hood", "storm",
+  "flap", "back", "panel", "roll", "internal", "outer", "base", "anti",
+  "treatment", "construction", "micro", "compatible", "adjustable", "seam",
+  "seams", "sealed", "fully", "tablet", "tablets", "gravity", "beam", "meter",
+  "meters", "resistance", "magnetic", "vault", "container", "protection",
+  "factor", "liter", "liters", "litre", "litres", "sack", "tube",
+  // Second pass: generic words found hiding inside otherwise-specific aliases
+  // (e.g. "rock" from "rock plate", "rain" from "rain fly").
+  "head", "shape", "design", "performance", "limit", "lower", "comfort",
+  "points", "lines", "rain", "floor", "ground", "cloth", "single", "double",
+  "self", "shoe", "wide", "snow", "load", "belt", "stack", "deep", "rock",
+  "neck", "lever", "twist", "hard", "soft", "jacket", "jackets", "shirt",
+  "wind", "size", "certified", "moisture", "vapor", "transmission", "column",
+  "knees", "season", "seasons", "material", "with", "weight", "daisy"
 ]);
 
 let fuzzyIndex = [];
@@ -89,7 +118,10 @@ function buildFuzzyIndex() {
   const seen = new Set();
   fuzzyIndex = [];
   for (const entry of glossary) {
-    const sources = [entry.term, ...(entry.aliases || [])];
+    // Only curated aliases feed the fuzzy index — entry.term is often a
+    // descriptive, prose-like title ("Adjustable Hood with Wire Brim") whose
+    // connector words would otherwise leak in as accidental fuzzy keys.
+    const sources = entry.aliases || [];
     for (const source of sources) {
       const words = source.match(/[A-Za-z][A-Za-z0-9'-]*/g) || [];
       for (const word of words) {
@@ -146,6 +178,11 @@ function findFuzzyMatches(text, exactMatches) {
     let best = null;
     for (const candidate of fuzzyIndex) {
       if (Math.abs(candidate.key.length - norm.length) > 2) continue;
+      // Require the first letter to match: real typos rarely land on the
+      // very first character, and this alone rules out most accidental
+      // collisions between ordinary words and unrelated glossary terms
+      // (e.g. "wear" vs. "bear", "built" vs. "quilt").
+      if (candidate.key[0] !== norm[0]) continue;
       const dist = levenshtein(norm, candidate.key);
       if (dist <= fuzzyThreshold(candidate.key.length) && (!best || dist < best.dist)) {
         best = { dist, entry: candidate.entry, key: candidate.key };
