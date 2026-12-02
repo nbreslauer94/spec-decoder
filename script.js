@@ -1,4 +1,5 @@
 let glossary = [];
+let activeCategory = "All";
 
 const SCALE_LABELS = ["Basic", "Good", "Great", "Excellent"];
 
@@ -345,11 +346,35 @@ function decode() {
   renderResults(matches);
 }
 
+function renderCategoryChips() {
+  const container = document.getElementById("glossary-filters");
+  const categories = ["All", ...new Set(glossary.map((entry) => entry.category))];
+
+  container.innerHTML = categories
+    .map(
+      (category) => `
+        <button class="chip${category === activeCategory ? " active" : ""}" data-category="${escapeHtml(category)}">
+          ${escapeHtml(category)}
+        </button>
+      `
+    )
+    .join("");
+
+  container.querySelectorAll(".chip").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeCategory = btn.dataset.category;
+      renderCategoryChips();
+      renderGlossary(document.getElementById("glossary-search").value);
+    });
+  });
+}
+
 function renderGlossary(filter) {
   const container = document.getElementById("glossary-list");
   const query = (filter || "").trim().toLowerCase();
 
   const filtered = glossary.filter((entry) => {
+    if (activeCategory !== "All" && entry.category !== activeCategory) return false;
     if (!query) return true;
     const haystack = [entry.term, entry.category, entry.short, ...(entry.aliases || [])]
       .join(" ")
@@ -358,7 +383,7 @@ function renderGlossary(filter) {
   });
 
   if (filtered.length === 0) {
-    container.innerHTML = `<p class="empty-state">No terms match "${escapeHtml(filter)}".</p>`;
+    container.innerHTML = `<p class="empty-state">No terms match${query ? ` "${escapeHtml(filter)}"` : ""}${activeCategory !== "All" ? ` in ${escapeHtml(activeCategory)}` : ""}.</p>`;
     return;
   }
 
@@ -420,6 +445,7 @@ async function init() {
   glossary = await response.json();
   buildFuzzyIndex();
 
+  renderCategoryChips();
   renderGlossary("");
   renderResults([]);
 }
