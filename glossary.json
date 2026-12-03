@@ -29,7 +29,10 @@
     "short": "Man-made insulation that still works wet.",
     "explain": "Synthetic insulation (brands like PrimaLoft, Thermoball, Climashield) is heavier than down for the same warmth, but keeps insulating when damp and dries fast. Good for wet or humid conditions, or budget gear.",
     "goodFor": "Damp climates, budget gear, or anything that might get soaked — rain jackets' liners, kids' gear, dog coats.",
-    "watchOutFor": "For the same warmth, it's bulkier and heavier to pack than down, so it's less ideal for multi-day backpacking where pack space and weight matter most."
+    "watchOutFor": "For the same warmth, it's bulkier and heavier to pack than down, so it's less ideal for multi-day backpacking where pack space and weight matter most.",
+    "goodForByCategory": {
+      "sleep": "Sleeping bags and quilts for damp climates or canoe/kayak trips, where a wet night's condensation won't ruin the insulation's warmth."
+    }
   },
   {
     "id": "hydrophobic-down",
@@ -61,7 +64,12 @@
     "explain": "This number is a lab test: how many millimeters of water the fabric can hold before it starts to seep through. Higher means more waterproof. Rain gear usually starts around 5,000mm (light showers) up to 20,000mm+ (heavy, sustained rain).",
     "ratingType": "waterproof",
     "goodFor": "Comparing how much sustained rain, or kneeling/sitting on wet ground, a fabric can handle before leaking.",
-    "watchOutFor": "A higher number looks better on paper, but seam taping and zipper design matter just as much in practice — a 20,000mm fabric with bad seams can still leak."
+    "watchOutFor": "A higher number looks better on paper, but seam taping and zipper design matter just as much in practice — a 20,000mm fabric with bad seams can still leak.",
+    "goodForByCategory": {
+      "apparel": "Comparing how much sustained rain a jacket or pair of pants can handle before it soaks through.",
+      "footwear": "Comparing how much standing water or wet ground a boot can handle before it leaks in at the seams or ankle.",
+      "shelter": "Comparing how well a tent floor or fly holds up to pooling water or heavy rain without leaking through."
+    }
   },
   {
     "id": "waterproof-k-rating",
@@ -84,7 +92,13 @@
     "explain": "This measures how many grams of water vapor can pass through a square meter of fabric in 24 hours. Higher means it breathes better, so you stay less sweaty and clammy during hard effort like uphill hiking. 5,000-10,000 is basic, 15,000-20,000 is good for active use, 20,000+ is excellent.",
     "ratingType": "breathability",
     "goodFor": "High-output activities like uphill hiking, ski touring, or trail running, where you'll sweat heavily inside the shell.",
-    "watchOutFor": "No waterproof/breathable fabric breathes as well as having no jacket at all — on intense efforts you may still want to vent (pit zips, unzip the front) rather than relying on the fabric alone."
+    "watchOutFor": "No waterproof/breathable fabric breathes as well as having no jacket at all — on intense efforts you may still want to vent (pit zips, unzip the front) rather than relying on the fabric alone.",
+    "goodForByCategory": {
+      "footwear": "Hot, high-output days on trail where you want a boot that won't leave your feet damp with sweat by lunchtime."
+    },
+    "watchOutForByCategory": {
+      "footwear": "No waterproof/breathable boot breathes as well as a non-waterproof trail shoe — on hot days your feet may still sweat more inside one than if it had just gotten a little wet."
+    }
   },
   {
     "id": "dwr",
@@ -94,7 +108,11 @@
     "short": "A coating that makes water bead up and roll off.",
     "explain": "DWR is a surface treatment, not the waterproof layer itself. It makes rain bead up so the outer fabric doesn't soak through and get heavy (\"wetting out\"). It wears off over time with use and washing, and needs to be reapplied to keep working well.",
     "goodFor": "Everyday light rain and drizzle protection, and keeping the outer fabric from soaking up water and feeling heavy.",
-    "watchOutFor": "It wears off with use, dirt, and washing — if water stops beading and starts soaking into the fabric (\"wetting out\"), it's time to reapply a DWR treatment, even if the waterproof layer underneath is still fine."
+    "watchOutFor": "It wears off with use, dirt, and washing — if water stops beading and starts soaking into the fabric (\"wetting out\"), it's time to reapply a DWR treatment, even if the waterproof layer underneath is still fine.",
+    "goodForByCategory": {
+      "footwear": "Keeping a boot's outer fabric or leather from soaking up water and getting heavy on wet trails or light rain.",
+      "shelter": "Keeping a tent fly's outer face shedding water instead of soaking through during steady rain."
+    }
   },
   {
     "id": "denier",
@@ -106,7 +124,12 @@
     "explain": "Denier measures the thickness of the individual threads in the fabric. Higher denier means thicker threads, which usually means tougher and more durable but heavier. Lower denier (like 7D-20D) is light and packable but more delicate; higher (40D-70D+) resists abrasion better.",
     "ratingType": "denier",
     "goodFor": "Choosing between a lighter, more packable version of gear and a heavier, tougher one for the same category — e.g. an ultralight tent floor vs. a rugged one.",
-    "watchOutFor": "Higher denier isn't automatically \"better\" — a heavy, bombproof fabric you never want to carry defeats the purpose on a long backpacking trip. Match it to how rough you'll actually be on the gear."
+    "watchOutFor": "Higher denier isn't automatically \"better\" — a heavy, bombproof fabric you never want to carry defeats the purpose on a long backpacking trip. Match it to how rough you'll actually be on the gear.",
+    "goodForByCategory": {
+      "apparel": "Choosing between a packable, lightweight shell and a burlier, tougher one — e.g. a 20D wind jacket vs. a 40D+ softshell.",
+      "pack": "Choosing between an ultralight daypack and a heavier-duty one for the same size — e.g. a 70D weekend pack vs. a 210D expedition pack.",
+      "shelter": "Choosing between a lighter, more packable tent and a heavier, tougher one — e.g. an ultralight tent floor vs. a rugged one."
+    }
   },
   {
     "id": "ripstop",
@@ -116,7 +139,12 @@
     "short": "A weave that stops small tears from spreading.",
     "explain": "Ripstop fabric has reinforcing threads woven in a grid pattern (you can sometimes see the little squares). If the fabric gets nicked or torn, the tear is much less likely to spread, even though the fabric itself isn't necessarily thicker.",
     "goodFor": "Gear that'll brush against rocks, branches, or rough ground — tents, packs, and shells where a small snag shouldn't become a big tear.",
-    "watchOutFor": "It resists tears from spreading, not punctures or abrasion — a sharp rock can still poke a hole, ripstop just keeps that hole from growing into a long rip."
+    "watchOutFor": "It resists tears from spreading, not punctures or abrasion — a sharp rock can still poke a hole, ripstop just keeps that hole from growing into a long rip.",
+    "goodForByCategory": {
+      "apparel": "Shells, pants, and jackets that'll brush against branches, rocks, or rough ground — where a small snag shouldn't become a big tear.",
+      "pack": "Packs that get dragged over rocks or scraped against gear — ripstop keeps a small snag from growing into a big rip.",
+      "shelter": "Tent flies and floors staked out over rough or rocky ground, where a small snag shouldn't become a big tear."
+    }
   },
   {
     "id": "merino-wool",
@@ -136,7 +164,11 @@
     "short": "A well-known waterproof, breathable membrane brand.",
     "explain": "Gore-Tex is a thin membrane laminated inside a jacket or shoe that blocks liquid water but lets water vapor escape. It's a trusted, premium option found on jackets, pants, and boots alike.",
     "goodFor": "All-around rain and wet-weather protection across jackets, pants, and boots, when you want a dependable, well-tested waterproof barrier.",
-    "watchOutFor": "In footwear especially, a waterproof membrane also blocks your foot's sweat from escaping, so your feet can end up damp from the inside on hot days even though no rain got in."
+    "watchOutFor": "It adds cost over a non-membrane fabric, and in very cold, dry conditions you may not need a dedicated waterproof-breathable layer at all.",
+    "watchOutForByCategory": {
+      "footwear": "In footwear especially, a waterproof membrane also blocks your foot's sweat from escaping, so your feet can end up damp from the inside on hot days even though no rain got in.",
+      "apparel": "A waterproof membrane doesn't breathe as well as an unlined shell, so on high-output efforts (uphill, aerobic) you may still run hot and clammy even in dry conditions."
+    }
   },
   {
     "id": "gore-tex-pro",
@@ -296,7 +328,10 @@
     "short": "A tough, abrasion-resistant nylon fabric brand.",
     "explain": "Cordura is a brand of hard-wearing nylon fabric known for resisting scuffs and scrapes better than plain nylon of the same weight. It shows up on backpacks, boots, and gear bottoms — the parts that take the most abuse. It's not waterproof by itself and needs a coating for that.",
     "goodFor": "The high-wear zones of packs, boots, and bags — bottoms, corners, straps — where scuffing and abrasion are the main threat.",
-    "watchOutFor": "It's not waterproof by itself, and it adds cost and weight versus plain nylon of the same denier — worth it where durability matters, less so where it doesn't."
+    "watchOutFor": "It's not waterproof by itself, and it adds cost and weight versus plain nylon of the same denier — worth it where durability matters, less so where it doesn't.",
+    "goodForByCategory": {
+      "apparel": "Reinforced high-wear zones on pants and jackets — knees, seat, elbows — where scuffing and abrasion are the main threat."
+    }
   },
   {
     "id": "dyneema-composite-fabric",

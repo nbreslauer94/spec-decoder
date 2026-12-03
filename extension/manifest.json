@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Spec Decoder",
+  "version": "0.1.0",
+  "description": "Decodes outdoor gear jargon on the product page you're looking at.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

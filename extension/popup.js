@@ -1,0 +1,171 @@
+// Phrases that mark the start of a section that isn't about the product
+// you're looking at (recommended items, reviews, Q&A, etc). We cut the page
+// text off at the first one we see, so matches below it don't leak in.
+// Add more here as you spot a retailer with different wording.
+const SECTION_BOUNDARY_PHRASES = [
+  "you may also like",
+  "customers also bought",
+  "customers also viewed",
+  "complete your kit",
+  "complete the look",
+  "frequently bought together",
+  "related products",
+  "recommended for you",
+  "customer reviews",
+  "ratings & reviews",
+  "ratings and reviews",
+  "write a review",
+  "questions & answers",
+  "questions and answers",
+  "people who bought this also bought",
+];
+
+const ICON_CHECK = `<svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M6.5 10.3l2.4 2.4 4.6-5.4"/></svg>`;
+const ICON_CAUTION = `<svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.2l7.3 13a1 1 0 01-.9 1.5H3.6a1 1 0 01-.9-1.5l7.3-13a1 1 0 011.8 0z"/><path d="M10 8.2v3.6" stroke-linecap="round"/><circle cx="10" cy="14.3" r="0.9" fill="currentColor" stroke="none"/></svg>`;
+
+async function getActiveTab() {
+  const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
+  return tab;
+}
+
+async function readPageText(tabId) {
+  const [{ result }] = await chrome.scripting.executeScript({
+    target: { tabId },
+    args: [SECTION_BOUNDARY_PHRASES],
+    func: (boundaryPhrases) => {
+      const fullText = document.body.innerText;
+      const lower = fullText.toLowerCase();
+      let cutoff = fullText.length;
+      for (const phrase of boundaryPhrases) {
+        const idx = lower.indexOf(phrase);
+        if (idx !== -1 && idx < cutoff) cutoff = idx;
+      }
+      return fullText.slice(0, cutoff);
+    },
+  });
+  return result;
+}
+
+// For each decoded spec, decides whether it's "good for" or "not ideal for"
+// (or both). A spec with a numeric rating scale (fill power, waterproof mm,
+// etc.) is judged by the actual level found on this page: a Great/Excellent
+// rating counts as "good for", Basic/Good counts as "not ideal for". A spec
+// with no numeric scale (a brand name, fabric type, etc.) has a tradeoff
+// that doesn't come in degrees, so it shows both sides.
+function computeFit(matches, category) {
+  const { parseNumber, rateValue, SCALE_LABELS } = SpecDecoder;
+  const seen = new Set();
+  const fit = [];
+
+  for (const m of matches) {
+    if (seen.has(m.entry.id)) continue;
+    seen.add(m.entry.id);
+    const entry = m.entry;
+
+    // Prefer a category-specific example (e.g. "pack" instead of the
+    // default "tent" example for ripstop) when the page's product category
+    // was recognized and this entry has one; otherwise fall back to the
+    // entry's generic text.
+    const goodForText = (category && entry.goodForByCategory && entry.goodForByCategory[category]) || entry.goodFor;
+    const watchOutForText = (category && entry.watchOutForByCategory && entry.watchOutForByCategory[category]) || entry.watchOutFor;
+
+    let level = null;
+    let levelLabel = null;
+    let goodFor = null;
+    let notIdealFor = null;
+
+    if (entry.ratingType && m.numberCaptured != null) {
+      const value = parseNumber(m.numberCaptured);
+      level = Number.isNaN(value) ? null : rateValue(entry.ratingType, value);
+      if (level != null) {
+        levelLabel = SCALE_LABELS[level];
+        if (level >= 2) goodFor = goodForText;
+        else notIdealFor = watchOutForText;
+      }
+    }
+
+    if (levelLabel == null) {
+      goodFor = goodForText;
+      notIdealFor = watchOutForText;
+    }
+
+    fit.push({ entry, level, levelLabel, goodFor, notIdealFor });
+  }
+
+  return fit;
+}
+
+function ratingBarHtml(level, levelLabel) {
+  if (level == null) return "";
+  const { SCALE_LABELS } = SpecDecoder;
+  const segments = SCALE_LABELS.map((_, i) =>
+    `<div class="segment ${i <= level ? "filled" : ""}"></div>`
+  ).join("");
+  return `
+    <div class="rating-bar">${segments}</div>
+    <div class="rating-label">${levelLabel}</div>
+  `;
+}
+
+function fitBlockHtml(goodFor, notIdealFor) {
+  const { escapeHtml } = SpecDecoder;
+  if (!goodFor && !notIdealFor) return "";
+  const good = goodFor
+    ? `<div class="fit-item fit-good">${ICON_CHECK}<p><strong>Good for:</strong> ${escapeHtml(goodFor)}</p></div>`
+    : "";
+  const watch = notIdealFor
+    ? `<div class="fit-item fit-watch">${ICON_CAUTION}<p><strong>Not ideal for:</strong> ${escapeHtml(notIdealFor)}</p></div>`
+    : "";
+  return `<div class="fit-block">${good}${watch}</div>`;
+}
+
+function renderResults(fit) {
+  const { escapeHtml } = SpecDecoder;
+  const resultsEl = document.getElementById("results");
+
+  let html = "";
+  for (const { entry, level, levelLabel, goodFor, notIdealFor } of fit) {
+    html += `
+      <div class="term-card">
+        <span class="category-tag">${escapeHtml(entry.category)}</span>
+        <h3>${escapeHtml(entry.term)}</h3>
+        <p class="short-explain">${escapeHtml(entry.short)}</p>
+        ${ratingBarHtml(level, levelLabel)}
+        <p class="full-explain">${escapeHtml(entry.explain)}</p>
+        ${fitBlockHtml(goodFor, notIdealFor)}
+      </div>
+    `;
+  }
+  resultsEl.innerHTML = html;
+}
+
+async function main() {
+  const summaryEl = document.getElementById("summary");
+  try {
+    const [tab, glossaryResponse] = await Promise.all([
+      getActiveTab(),
+      fetch("glossary.json"),
+    ]);
+    const glossary = await glossaryResponse.json();
+
+    const text = await readPageText(tab.id);
+    // Exact matches only: scraped page text is the retailer's own precise
+    // wording, never a typo, so the typo-tolerant fuzzy matching that helps
+    // on the paste-and-decode website would only add false positives here.
+    const matches = SpecDecoder.findMatches(glossary, text);
+
+    if (matches.length === 0) {
+      summaryEl.textContent = "No gear specs recognized on this page.";
+      return;
+    }
+
+    const category = SpecDecoder.detectCategory(text);
+    const fit = computeFit(matches, category);
+    summaryEl.textContent = `${fit.length} spec${fit.length === 1 ? "" : "s"} found on this page`;
+    renderResults(fit);
+  } catch (err) {
+    summaryEl.textContent = `Couldn't read this page: ${err.message}`;
+  }
+}
+
+main();
