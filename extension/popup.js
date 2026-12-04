@@ -22,6 +22,19 @@ const SECTION_BOUNDARY_PHRASES = [
 
 const ICON_CHECK = `<svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M6.5 10.3l2.4 2.4 4.6-5.4"/></svg>`;
 const ICON_CAUTION = `<svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.2l7.3 13a1 1 0 01-.9 1.5H3.6a1 1 0 01-.9-1.5l7.3-13a1 1 0 011.8 0z"/><path d="M10 8.2v3.6" stroke-linecap="round"/><circle cx="10" cy="14.3" r="0.9" fill="currentColor" stroke="none"/></svg>`;
+const ICON_CHEVRON = `<svg class="chevron" viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8l4 4 4-4"/></svg>`;
+
+// Each card is collapsed to just its name + byline by default; clicking the
+// header reveals the rating bar, full explanation, and fit block. One
+// delegated listener on the results container handles every card, since
+// they're re-rendered as a batch of innerHTML on every decode.
+document.getElementById("results").addEventListener("click", (event) => {
+  const header = event.target.closest(".card-header");
+  if (!header) return;
+  const expanded = header.getAttribute("aria-expanded") === "true";
+  header.setAttribute("aria-expanded", String(!expanded));
+  header.nextElementSibling.hidden = expanded;
+});
 
 async function getActiveTab() {
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
@@ -127,12 +140,19 @@ function renderResults(fit) {
   for (const { entry, level, levelLabel, goodFor, notIdealFor } of fit) {
     html += `
       <div class="term-card">
-        <span class="category-tag">${escapeHtml(entry.category)}</span>
-        <h3>${escapeHtml(entry.term)}</h3>
-        <p class="short-explain">${escapeHtml(entry.short)}</p>
-        ${ratingBarHtml(level, levelLabel)}
-        <p class="full-explain">${escapeHtml(entry.explain)}</p>
-        ${fitBlockHtml(goodFor, notIdealFor)}
+        <button class="card-header" type="button" aria-expanded="false">
+          <span class="header-text">
+            <span class="category-tag">${escapeHtml(entry.category)}</span>
+            <h3>${escapeHtml(entry.term)}</h3>
+            <p class="short-explain">${escapeHtml(entry.short)}</p>
+          </span>
+          ${ICON_CHEVRON}
+        </button>
+        <div class="card-body" hidden>
+          ${ratingBarHtml(level, levelLabel)}
+          <p class="full-explain">${escapeHtml(entry.explain)}</p>
+          ${fitBlockHtml(goodFor, notIdealFor)}
+        </div>
       </div>
     `;
   }

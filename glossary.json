@@ -159,7 +159,7 @@
   {
     "id": "gore-tex",
     "term": "Gore-Tex",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["gore-tex", "goretex", "gore tex"],
     "short": "A well-known waterproof, breathable membrane brand.",
     "explain": "Gore-Tex is a thin membrane laminated inside a jacket or shoe that blocks liquid water but lets water vapor escape. It's a trusted, premium option found on jackets, pants, and boots alike.",
@@ -173,7 +173,7 @@
   {
     "id": "gore-tex-pro",
     "term": "Gore-Tex Pro",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["gore-tex pro", "goretex pro", "gore tex pro"],
     "short": "The toughest, most breathable Gore-Tex tier.",
     "explain": "Gore-Tex Pro is the top tier of Gore-Tex, built with a tougher inner backer and tuned for heavy, sustained use in rough conditions — mountaineering and ski touring rather than casual day hikes. It costs more but holds up to more abuse.",
@@ -183,7 +183,7 @@
   {
     "id": "gore-tex-paclite",
     "term": "Gore-Tex Paclite",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["gore-tex paclite", "goretex paclite", "gore tex paclite"],
     "short": "A lighter, more packable, budget-friendly Gore-Tex.",
     "explain": "Paclite swaps Gore-Tex's usual soft inner liner for a thin sprayed-on coating, shaving weight and pack size at the cost of some durability and interior comfort. Good for an emergency shell you throw in your pack.",
@@ -193,7 +193,7 @@
   {
     "id": "gore-tex-infinium",
     "term": "Gore-Tex Infinium",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["gore-tex infinium", "goretex infinium", "gore tex infinium", "infinium"],
     "short": "Windproof and water-resistant, but not fully waterproof.",
     "explain": "Gore-Tex Infinium is a separate line from regular Gore-Tex — it blocks wind and resists light moisture while breathing very well, but it isn't meant to handle sustained rain. Think windproof softshells and cold-weather midlayers, not rain jackets.",
@@ -203,7 +203,7 @@
   {
     "id": "event",
     "term": "eVent",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["event fabric", "event membrane"],
     "short": "A waterproof, breathable membrane competing with Gore-Tex.",
     "explain": "eVent is another waterproof/breathable membrane technology, often praised for breathing a bit better during hard aerobic effort than some Gore-Tex versions, though it can be less common and pricier.",
@@ -213,7 +213,7 @@
   {
     "id": "polartec",
     "term": "Polartec",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["polartec", "polartec alpha", "polartec power grid", "polartec power stretch", "polartec thermal pro"],
     "short": "A fabric brand covering fleece, stretch, and insulation types.",
     "explain": "Polartec makes many different fabrics under one name, so check which type: \"Alpha\" is a breathable active insulation for aerobic activity, \"Power Stretch\" and \"Power Grid\" are stretchy grid-fleece layers, and \"Thermal Pro\" is a warm, fuzzy fleece.",
@@ -223,7 +223,7 @@
   {
     "id": "neoshell",
     "term": "Polartec NeoShell",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["neoshell", "neo shell"],
     "short": "A waterproof fabric built to breathe unusually well during hard effort.",
     "explain": "NeoShell is a waterproof membrane from Polartec designed to breathe noticeably better than many traditional waterproof fabrics during high-output activity like climbing or fast hiking, while still holding a solid waterproof rating.",
@@ -233,7 +233,7 @@
   {
     "id": "primaloft",
     "term": "PrimaLoft",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["primaloft", "primaloft gold", "primaloft silver", "primaloft black"],
     "short": "A popular synthetic insulation brand.",
     "explain": "PrimaLoft is synthetic insulation that mimics down's warmth and compressibility while still insulating when wet. \"Gold\" is the warmest/highest-end tier, \"Silver\" is a mid-tier balance of warmth and cost, \"Black\" is often used for tougher, more water-resistant applications.",
@@ -243,7 +243,7 @@
   {
     "id": "thinsulate",
     "term": "Thinsulate",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["thinsulate"],
     "short": "3M's thin synthetic insulation, popular in gloves and boots.",
     "explain": "Thinsulate is a synthetic insulation made of very fine fibers that trap warm air without much bulk, adding warmth without making gloves, boots, or jackets feel thick. Like other synthetics, it keeps working even if it gets damp.",
@@ -253,7 +253,7 @@
   {
     "id": "h2no",
     "term": "H2No",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["h2no", "h2no performance standard"],
     "short": "Patagonia's in-house waterproof/breathable fabric system.",
     "explain": "H2No is Patagonia's own waterproof, breathable fabric (not an outside brand's membrane), usually paired with a PFC-free DWR coating. It comes in 2-layer, 2.5-layer, and 3-layer versions — more layers generally means more durable and breathable, but heavier and pricier.",
@@ -263,7 +263,7 @@
   {
     "id": "futurelight",
     "term": "FUTURELIGHT",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["futurelight"],
     "short": "The North Face's waterproof, highly breathable membrane.",
     "explain": "FUTURELIGHT is The North Face's waterproof/breathable membrane, built with a nanofiber spinning process that leaves it stretchier and more breathable than many older membranes, while still blocking rain.",
@@ -273,7 +273,7 @@
   {
     "id": "outdry-extreme",
     "term": "OutDry Extreme",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["outdry extreme", "outdry ex"],
     "short": "Columbia's membrane worn on the outside of the jacket.",
     "explain": "Most waterproof jackets hide their membrane between fabric layers, which can still \"wet out\" (soak and feel heavy) on the outer face. OutDry Extreme puts the waterproof membrane on the outside instead, so the surface itself can't soak up water — it just beads and rolls off.",
@@ -283,7 +283,7 @@
   {
     "id": "omni-tech",
     "term": "Omni-Tech",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["omni-tech", "omnitech"],
     "short": "Columbia's everyday waterproof/breathable fabric.",
     "explain": "Omni-Tech is Columbia's standard waterproof-breathable fabric line, used across many of their more affordable rain jackets — it pulls sweat vapor away from your skin while blocking rain from outside.",
@@ -293,7 +293,7 @@
   {
     "id": "omni-heat",
     "term": "Omni-Heat",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["omni-heat", "omniheat"],
     "short": "A warmth-boosting lining with tiny dots that reflect body heat.",
     "explain": "Omni-Heat is a lining printed with small silver dots (similar idea to an emergency blanket) that reflect some of your body heat back toward you, while gaps between the dots still let sweat vapor escape. It's about added warmth, not waterproofing.",
@@ -303,7 +303,7 @@
   {
     "id": "pertex-quantum",
     "term": "Pertex Quantum",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["pertex quantum"],
     "short": "A lightweight, tightly-woven nylon that holds in down or synthetic fill.",
     "explain": "Pertex Quantum is a light, softly-woven fabric used as the outer shell of down jackets and sleeping bags. It isn't meant to be waterproof — its job is to let the insulation underneath fully loft up while resisting wind and light moisture.",
@@ -313,7 +313,7 @@
   {
     "id": "pertex-shield",
     "term": "Pertex Shield",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["pertex shield"],
     "short": "A lightweight waterproof, breathable fabric for rain shells.",
     "explain": "Pertex Shield is a waterproof/breathable membrane fabric (competing with Gore-Tex and similar), built in layers for a shell that keeps rain out while staying light and breathable.",
@@ -323,7 +323,7 @@
   {
     "id": "cordura",
     "term": "Cordura",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["cordura"],
     "short": "A tough, abrasion-resistant nylon fabric brand.",
     "explain": "Cordura is a brand of hard-wearing nylon fabric known for resisting scuffs and scrapes better than plain nylon of the same weight. It shows up on backpacks, boots, and gear bottoms — the parts that take the most abuse. It's not waterproof by itself and needs a coating for that.",
@@ -336,7 +336,7 @@
   {
     "id": "dyneema-composite-fabric",
     "term": "Dyneema Composite Fabric (DCF)",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["dyneema composite fabric", "dcf", "cuben fiber", "dyneema"],
     "short": "An extremely light, waterproof, very strong laminated fabric (formerly Cuben Fiber).",
     "explain": "DCF (once known as Cuben Fiber) is a non-woven laminate — crisscrossed ultra-strong fibers sandwiched in thin plastic film — used for ultralight backpacks, tents, and stuff sacks. It's naturally waterproof and very strong for its weight, but expensive and less forgiving of abrasion than woven nylon.",
@@ -346,7 +346,7 @@
   {
     "id": "x-pac",
     "term": "X-Pac",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["x-pac", "xpac"],
     "short": "A layered, laminated fabric used in durable, lightly waterproof packs.",
     "explain": "X-Pac is a laminated fabric made of several thin layers (a face fabric, a waterproof film, and a backing) bonded together, giving it light weight, decent waterproofness, and good shape-holding structure. It's a common alternative to Dyneema Composite Fabric on packs that want more abrasion resistance.",
@@ -883,7 +883,7 @@
   {
     "id": "softshell",
     "term": "Softshell",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["softshell", "soft shell jacket"],
     "short": "A stretchy, breathable jacket built for comfort in motion, not downpours.",
     "explain": "Softshell jackets use stretchy woven fabric that breathes well and blocks wind and light moisture, prioritizing comfort and mobility during activity over full waterproofing. They're built for \"weather you move through,\" not weather that sits on you.",
@@ -893,7 +893,7 @@
   {
     "id": "hardshell",
     "term": "Hardshell",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["hardshell", "hard shell jacket"],
     "short": "A fully waterproof, less stretchy jacket built to block real weather.",
     "explain": "Hardshell jackets use a laminated waterproof/breathable membrane (Gore-Tex, H2No, and similar) to block out sustained rain, snow, and wind completely. They trade some stretch and breathability for that full weather protection.",
@@ -903,7 +903,7 @@
   {
     "id": "windshell",
     "term": "Windshell / Wind Shirt",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["windshell", "wind shirt", "wind jacket"],
     "short": "An ultralight layer that blocks wind but isn't waterproof.",
     "explain": "A windshell is a minimal, often very packable layer designed purely to cut wind chill, without the weight, cost, or breathability tradeoffs of a full waterproof shell. It won't keep rain out for long.",
@@ -925,7 +925,7 @@
   {
     "id": "pit-zips",
     "term": "Pit Zips",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["pit zips", "underarm zips", "venting zippers"],
     "short": "Zippered vents under the arms for dumping heat without removing the jacket.",
     "explain": "Pit zips are zippers running along the underside of the arms that you can open for quick ventilation during high effort, without having to stop and take the whole jacket off.",
@@ -935,7 +935,7 @@
   {
     "id": "storm-flap",
     "term": "Storm Flap",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["storm flap"],
     "short": "A fabric flap covering a zipper to add an extra layer against rain.",
     "explain": "A storm flap is a strip of fabric that covers the main zipper (or a pit zip) from the outside, adding a backup barrier against rain working through the zipper's teeth.",
@@ -945,7 +945,7 @@
   {
     "id": "water-resistant-zipper",
     "term": "Water-Resistant Zipper (YKK Aquaguard)",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["ykk aquaguard", "aquaguard zipper", "water-resistant zipper", "water resistant zipper"],
     "short": "A treated zipper that resists water on its own, without a storm flap.",
     "explain": "A water-resistant zipper (YKK's Aquaguard is the common brand) has a coated tape and tighter teeth that block most water from working through, letting a jacket skip the extra weight of a separate storm flap over it.",
@@ -955,7 +955,7 @@
   {
     "id": "articulated-fit",
     "term": "Articulated Fit",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["articulated fit", "articulated sleeves", "articulated knees"],
     "short": "Pre-curved sleeves or knees that move with your body instead of against it.",
     "explain": "An articulated fit means the sleeves or knees are cut and sewn with a slight pre-bend, matching the natural angle of a bent arm or knee, so the garment doesn't ride up or restrict movement during climbing, scrambling, or high steps.",
@@ -985,7 +985,7 @@
   {
     "id": "brushed-fleece",
     "term": "Brushed Fleece / Microfleece",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["brushed fleece", "microfleece"],
     "short": "A soft, lightweight fleece fabric brushed to feel fuzzy against skin.",
     "explain": "Brushed or microfleece fabric is mechanically brushed to raise a soft nap on the surface, giving it a cozy, fuzzy feel while staying thin and lightweight — common in midweight base layers and light midlayers.",
@@ -995,7 +995,7 @@
   {
     "id": "helmet-compatible-hood",
     "term": "Helmet-Compatible Hood",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["helmet-compatible hood", "helmet compatible hood"],
     "short": "A larger, roomier hood sized to fit over a climbing or ski helmet.",
     "explain": "A helmet-compatible hood is cut with extra volume and adjustment range so it fits comfortably over a climbing or ski helmet, not just a bare head — usually with drawcords to cinch it down snugly when worn without one.",
@@ -1005,7 +1005,7 @@
   {
     "id": "wire-brim-hood",
     "term": "Adjustable Hood with Wire Brim",
-    "category": "Membranes & Brands",
+    "category": "Brands & Technologies",
     "aliases": ["wire brim hood", "stiffened brim hood"],
     "short": "A hood with a semi-rigid edge that holds its shape and shields your eyes.",
     "explain": "A wire (or laminate) brim is sewn into the front edge of a hood to hold its shape, acting like a small cap visor that keeps rain off your face and improves peripheral vision compared to a hood that just flops forward.",
