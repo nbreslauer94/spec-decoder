@@ -120,6 +120,18 @@ function ratingBarHtml(level, levelLabel) {
   `;
 }
 
+function fitTeaserHtml(goodFor, notIdealFor) {
+  const { escapeHtml } = SpecDecoder;
+  if (!goodFor && !notIdealFor) return "";
+  const good = goodFor
+    ? `<div class="fit-teaser-item good">${ICON_CHECK}<span>Good for: ${escapeHtml(goodFor)}</span></div>`
+    : "";
+  const watch = notIdealFor
+    ? `<div class="fit-teaser-item watch">${ICON_CAUTION}<span>Not ideal for: ${escapeHtml(notIdealFor)}</span></div>`
+    : "";
+  return `<div class="fit-teaser">${good}${watch}</div>`;
+}
+
 function fitBlockHtml(goodFor, notIdealFor) {
   const { escapeHtml } = SpecDecoder;
   if (!goodFor && !notIdealFor) return "";
@@ -145,6 +157,7 @@ function renderResults(fit) {
             <span class="category-tag">${escapeHtml(entry.category)}</span>
             <h3>${escapeHtml(entry.term)}</h3>
             <p class="short-explain">${escapeHtml(entry.short)}</p>
+            ${fitTeaserHtml(goodFor, notIdealFor)}
           </span>
           ${ICON_CHEVRON}
         </button>

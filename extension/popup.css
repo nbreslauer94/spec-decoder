@@ -128,9 +128,39 @@ body {
 }
 
 .term-card .short-explain {
-  font-weight: 600;
+  font-weight: 500;
   font-size: 0.85rem;
   margin: 0.2rem 0;
+  color: var(--muted);
+}
+
+.fit-teaser {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  margin-top: 0.35rem;
+}
+
+.fit-teaser-item {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.78rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fit-teaser-item svg {
+  flex-shrink: 0;
+}
+
+.fit-teaser-item.good {
+  color: var(--accent-dark);
+}
+
+.fit-teaser-item.watch {
+  color: var(--warn);
 }
 
 .term-card .full-explain {
