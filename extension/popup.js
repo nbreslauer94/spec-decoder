@@ -120,14 +120,45 @@ function ratingBarHtml(level, levelLabel) {
   `;
 }
 
+// Picks a short, coherent lead-in for the collapsed-card teaser instead of
+// blindly cutting the full goodFor/watchOutFor sentence off at a fixed
+// character count (which can land mid-word or mid-clause). Prefers the
+// sentence's first natural clause (up to a dash, semicolon, or period), then
+// falls back to trimming at the last whole word that fits. The budget is for
+// the whole visible line (label prefix + text), measured against the
+// collapsed card's teaser row at 380px popup width — so a longer label like
+// "Not ideal for:" leaves less room for the text than "Good for:" does.
+const TEASER_LINE_MAX_CHARS = 41;
+const CLAUSE_BOUNDARIES = [" — ", " – ", "; ", ". "];
+
+function teaserText(text, prefix) {
+  if (!text) return text;
+  const maxChars = TEASER_LINE_MAX_CHARS - prefix.length;
+
+  let clause = text;
+  let cutoff = text.length;
+  for (const boundary of CLAUSE_BOUNDARIES) {
+    const idx = text.indexOf(boundary);
+    if (idx !== -1 && idx < cutoff) cutoff = idx;
+  }
+  if (cutoff < text.length) clause = text.slice(0, cutoff);
+
+  if (clause.length <= maxChars) return clause;
+
+  const trimmed = clause.slice(0, maxChars);
+  const lastSpace = trimmed.lastIndexOf(" ");
+  const wordBoundaryCut = lastSpace > 0 ? trimmed.slice(0, lastSpace) : trimmed;
+  return `${wordBoundaryCut.trimEnd()}…`;
+}
+
 function fitTeaserHtml(goodFor, notIdealFor) {
   const { escapeHtml } = SpecDecoder;
   if (!goodFor && !notIdealFor) return "";
   const good = goodFor
-    ? `<div class="fit-teaser-item good">${ICON_CHECK}<span>Good for: ${escapeHtml(goodFor)}</span></div>`
+    ? `<div class="fit-teaser-item good">${ICON_CHECK}<span>Good for: ${escapeHtml(teaserText(goodFor, "Good for: "))}</span></div>`
     : "";
   const watch = notIdealFor
-    ? `<div class="fit-teaser-item watch">${ICON_CAUTION}<span>Not ideal for: ${escapeHtml(notIdealFor)}</span></div>`
+    ? `<div class="fit-teaser-item watch">${ICON_CAUTION}<span>Not ideal for: ${escapeHtml(teaserText(notIdealFor, "Not ideal for: "))}</span></div>`
     : "";
   return `<div class="fit-teaser">${good}${watch}</div>`;
 }
