@@ -78,31 +78,45 @@ function computeFit(matches, category) {
     // Prefer a category-specific example (e.g. "pack" instead of the
     // default "tent" example for ripstop) when the page's product category
     // was recognized and this entry has one; otherwise fall back to the
-    // entry's generic text.
+    // entry's generic text. The *Teaser fields are optional hand-written
+    // short versions for the collapsed card (see fitTeaserHtml); when an
+    // entry doesn't have one, the collapsed view falls back to truncating
+    // the full text algorithmically.
     const goodForText = (category && entry.goodForByCategory && entry.goodForByCategory[category]) || entry.goodFor;
     const watchOutForText = (category && entry.watchOutForByCategory && entry.watchOutForByCategory[category]) || entry.watchOutFor;
+    const goodForTeaserText = (category && entry.goodForTeaserByCategory && entry.goodForTeaserByCategory[category]) || entry.goodForTeaser || null;
+    const watchOutForTeaserText = (category && entry.watchOutForTeaserByCategory && entry.watchOutForTeaserByCategory[category]) || entry.watchOutForTeaser || null;
 
     let level = null;
     let levelLabel = null;
     let goodFor = null;
     let notIdealFor = null;
+    let goodForTeaser = null;
+    let notIdealForTeaser = null;
 
     if (entry.ratingType && m.numberCaptured != null) {
       const value = parseNumber(m.numberCaptured);
       level = Number.isNaN(value) ? null : rateValue(entry.ratingType, value);
       if (level != null) {
         levelLabel = SCALE_LABELS[level];
-        if (level >= 2) goodFor = goodForText;
-        else notIdealFor = watchOutForText;
+        if (level >= 2) {
+          goodFor = goodForText;
+          goodForTeaser = goodForTeaserText;
+        } else {
+          notIdealFor = watchOutForText;
+          notIdealForTeaser = watchOutForTeaserText;
+        }
       }
     }
 
     if (levelLabel == null) {
       goodFor = goodForText;
       notIdealFor = watchOutForText;
+      goodForTeaser = goodForTeaserText;
+      notIdealForTeaser = watchOutForTeaserText;
     }
 
-    fit.push({ entry, level, levelLabel, goodFor, notIdealFor });
+    fit.push({ entry, level, levelLabel, goodFor, notIdealFor, goodForTeaser, notIdealForTeaser });
   }
 
   return fit;
@@ -124,16 +138,15 @@ function ratingBarHtml(level, levelLabel) {
 // blindly cutting the full goodFor/watchOutFor sentence off at a fixed
 // character count (which can land mid-word or mid-clause). Prefers the
 // sentence's first natural clause (up to a dash, semicolon, or period), then
-// falls back to trimming at the last whole word that fits. The budget is for
-// the whole visible line (label prefix + text), measured against the
-// collapsed card's teaser row at 380px popup width — so a longer label like
-// "Not ideal for:" leaves less room for the text than "Good for:" does.
-const TEASER_LINE_MAX_CHARS = 41;
+// falls back to trimming at the last whole word that fits. The collapsed
+// teaser shows icon + text only (no "Good for:" label, which is sr-only
+// there — the full label still appears when the card is expanded), so the
+// whole budget goes to the text itself.
+const TEASER_LINE_MAX_CHARS = 39;
 const CLAUSE_BOUNDARIES = [" — ", " – ", "; ", ". "];
 
-function teaserText(text, prefix) {
+function teaserText(text, maxChars = TEASER_LINE_MAX_CHARS) {
   if (!text) return text;
-  const maxChars = TEASER_LINE_MAX_CHARS - prefix.length;
 
   let clause = text;
   let cutoff = text.length;
@@ -151,14 +164,14 @@ function teaserText(text, prefix) {
   return `${wordBoundaryCut.trimEnd()}…`;
 }
 
-function fitTeaserHtml(goodFor, notIdealFor) {
+function fitTeaserHtml(goodFor, notIdealFor, goodForTeaser, notIdealForTeaser) {
   const { escapeHtml } = SpecDecoder;
   if (!goodFor && !notIdealFor) return "";
   const good = goodFor
-    ? `<div class="fit-teaser-item good">${ICON_CHECK}<span>Good for: ${escapeHtml(teaserText(goodFor, "Good for: "))}</span></div>`
+    ? `<div class="fit-teaser-item good"><span class="sr-only">Good for: </span>${ICON_CHECK}<span>${escapeHtml(goodForTeaser || teaserText(goodFor))}</span></div>`
     : "";
   const watch = notIdealFor
-    ? `<div class="fit-teaser-item watch">${ICON_CAUTION}<span>Not ideal for: ${escapeHtml(teaserText(notIdealFor, "Not ideal for: "))}</span></div>`
+    ? `<div class="fit-teaser-item watch"><span class="sr-only">Not ideal for: </span>${ICON_CAUTION}<span>${escapeHtml(notIdealForTeaser || teaserText(notIdealFor))}</span></div>`
     : "";
   return `<div class="fit-teaser">${good}${watch}</div>`;
 }
@@ -180,7 +193,7 @@ function renderResults(fit) {
   const resultsEl = document.getElementById("results");
 
   let html = "";
-  for (const { entry, level, levelLabel, goodFor, notIdealFor } of fit) {
+  for (const { entry, level, levelLabel, goodFor, notIdealFor, goodForTeaser, notIdealForTeaser } of fit) {
     html += `
       <div class="term-card">
         <button class="card-header" type="button" aria-expanded="false">
@@ -188,7 +201,7 @@ function renderResults(fit) {
             <span class="category-tag">${escapeHtml(entry.category)}</span>
             <h3>${escapeHtml(entry.term)}</h3>
             <p class="short-explain">${escapeHtml(entry.short)}</p>
-            ${fitTeaserHtml(goodFor, notIdealFor)}
+            ${fitTeaserHtml(goodFor, notIdealFor, goodForTeaser, notIdealForTeaser)}
           </span>
           ${ICON_CHEVRON}
         </button>

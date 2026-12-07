@@ -9,7 +9,9 @@
     "explain": "Fill power measures how much space an ounce of down fluffs up to fill. Higher numbers mean more trapped air, so more warmth per ounce. It does not tell you total warmth — that also depends on how much down is used.",
     "ratingType": "fillPower",
     "goodFor": "Comparing the warmth-for-weight of two down jackets or sleeping bags of similar design.",
-    "watchOutFor": "A high fill-power number alone doesn't mean \"warm\" — a 900-fill jacket with very little down in it can be colder than a 650-fill jacket stuffed with more. Check the total fill weight too if it's listed."
+    "watchOutFor": "A high fill-power number alone doesn't mean \"warm\" — a 900-fill jacket with very little down in it can be colder than a 650-fill jacket stuffed with more. Check the total fill weight too if it's listed.",
+    "goodForTeaser": "Comparing two jackets' warmth-to-weight",
+    "watchOutForTeaser": "High number alone doesn't mean warmer"
   },
   {
     "id": "down-generic",
@@ -19,7 +21,8 @@
     "short": "Natural insulation from goose or duck feathers.",
     "explain": "Down is extremely warm for its weight and packs down small, but it loses most of its warmth when wet and takes a long time to dry. Good for cold, dry conditions.",
     "goodFor": "Cold, dry trips (winter hiking, high-altitude camping) where you want maximum warmth for the least weight and bulk.",
-    "watchOutFor": "Trips with likely rain or high humidity — down clumps and stops insulating when it gets wet, and takes a long time to dry out in the field."
+    "watchOutFor": "Trips with likely rain or high humidity — down clumps and stops insulating when it gets wet, and takes a long time to dry out in the field.",
+    "goodForTeaser": "Cold, dry trips needing max warmth"
   },
   {
     "id": "synthetic-insulation",
@@ -32,6 +35,11 @@
     "watchOutFor": "For the same warmth, it's bulkier and heavier to pack than down, so it's less ideal for multi-day backpacking where pack space and weight matter most.",
     "goodForByCategory": {
       "sleep": "Sleeping bags and quilts for damp climates or canoe/kayak trips, where a wet night's condensation won't ruin the insulation's warmth."
+    },
+    "goodForTeaser": "Damp climates and budget gear",
+    "watchOutForTeaser": "Heavier and bulkier than down overall",
+    "goodForTeaserByCategory": {
+      "sleep": "Sleeping bags for damp climates/trips"
     }
   },
   {
@@ -42,7 +50,8 @@
     "short": "Down treated so it resists clumping when damp.",
     "explain": "Regular down loses most of its warmth when wet because the clusters clump together. Hydrophobic down has a water-repellent treatment on each cluster, so it resists soaking up moisture, dries faster, and keeps insulating longer in damp conditions — though it still isn't as reliable when soaked as synthetic insulation.",
     "goodFor": "3-season trips where you want down's warmth-to-weight but some insurance against morning condensation or light drizzle.",
-    "watchOutFor": "It's an improvement, not a fix — in a real downpour it'll still eventually wet out and lose warmth, just more slowly than untreated down."
+    "watchOutFor": "It's an improvement, not a fix — in a real downpour it'll still eventually wet out and lose warmth, just more slowly than untreated down.",
+    "goodForTeaser": "Down warmth with some damp resistance"
   },
   {
     "id": "responsible-down-standard",
@@ -52,7 +61,9 @@
     "short": "A certification that the down came from humanely-treated birds.",
     "explain": "RDS is a certification label confirming the down in a product was traced back to farms that didn't force-feed birds or pull feathers from live animals. It's about how the down was sourced, not how warm or compressible it is.",
     "goodFor": "Shoppers who care about the animal-welfare practices behind their gear's down supply chain.",
-    "watchOutFor": "It says nothing about warmth, weight, or durability — don't treat it as a performance spec, just an ethical-sourcing one."
+    "watchOutFor": "It says nothing about warmth, weight, or durability — don't treat it as a performance spec, just an ethical-sourcing one.",
+    "goodForTeaser": "Shoppers who care about animal welfare",
+    "watchOutForTeaser": "Says nothing about warmth or durability"
   },
   {
     "id": "waterproof-rating",
@@ -69,6 +80,13 @@
       "apparel": "Comparing how much sustained rain a jacket or pair of pants can handle before it soaks through.",
       "footwear": "Comparing how much standing water or wet ground a boot can handle before it leaks in at the seams or ankle.",
       "shelter": "Comparing how well a tent floor or fly holds up to pooling water or heavy rain without leaking through."
+    },
+    "goodForTeaser": "Comparing rain resistance of fabrics",
+    "watchOutForTeaser": "Seams matter as much as the number",
+    "goodForTeaserByCategory": {
+      "apparel": "Comparing rain protection in apparel",
+      "footwear": "Comparing boots' water resistance",
+      "shelter": "Comparing tent rain resistance"
     }
   },
   {
@@ -80,7 +98,9 @@
     "short": "Shorthand for waterproofing and breathability together.",
     "explain": "Written like \"20K/20K\", the first number is waterproofing (in thousands of mm) and the second is breathability (in thousands of g/m² per 24 hours). Bigger numbers on both sides are better; 10K/10K is entry-level, 20K/20K+ is serious all-day performance.",
     "goodFor": "A quick side-by-side glance at a jacket's weather protection vs. sweat management, in one shorthand number.",
-    "watchOutFor": "Lab numbers don't always match real-world feel — a jacket can be technically breathable on paper and still feel clammy during hard uphill effort."
+    "watchOutFor": "Lab numbers don't always match real-world feel — a jacket can be technically breathable on paper and still feel clammy during hard uphill effort.",
+    "goodForTeaser": "Comparing weather vs. sweat protection",
+    "watchOutForTeaser": "Lab tests don't always match real feel"
   },
   {
     "id": "breathability",
@@ -98,6 +118,14 @@
     },
     "watchOutForByCategory": {
       "footwear": "No waterproof/breathable boot breathes as well as a non-waterproof trail shoe — on hot days your feet may still sweat more inside one than if it had just gotten a little wet."
+    },
+    "goodForTeaser": "High-output trips like uphill hiking",
+    "watchOutForTeaser": "Breathes less than having no jacket",
+    "goodForTeaserByCategory": {
+      "footwear": "Hot days on trail, keeps feet dry"
+    },
+    "watchOutForTeaserByCategory": {
+      "footwear": "Feet may sweat more than non-WP shoes"
     }
   },
   {
@@ -112,6 +140,12 @@
     "goodForByCategory": {
       "footwear": "Keeping a boot's outer fabric or leather from soaking up water and getting heavy on wet trails or light rain.",
       "shelter": "Keeping a tent fly's outer face shedding water instead of soaking through during steady rain."
+    },
+    "goodForTeaser": "Everyday light rain protection",
+    "watchOutForTeaser": "Wears off with use, so reapply it",
+    "goodForTeaserByCategory": {
+      "footwear": "Keeps boots from soaking up water",
+      "shelter": "Keeps tent fly shedding water"
     }
   },
   {
@@ -129,6 +163,13 @@
       "apparel": "Choosing between a packable, lightweight shell and a burlier, tougher one — e.g. a 20D wind jacket vs. a 40D+ softshell.",
       "pack": "Choosing between an ultralight daypack and a heavier-duty one for the same size — e.g. a 70D weekend pack vs. a 210D expedition pack.",
       "shelter": "Choosing between a lighter, more packable tent and a heavier, tougher one — e.g. an ultralight tent floor vs. a rugged one."
+    },
+    "goodForTeaser": "Choosing lighter vs. tougher gear",
+    "watchOutForTeaser": "Higher isn't automatically better",
+    "goodForTeaserByCategory": {
+      "apparel": "Choosing packable vs. burly shells",
+      "pack": "Choosing light vs. heavy-duty packs",
+      "shelter": "Choosing lighter vs. tougher tents"
     }
   },
   {
@@ -144,6 +185,13 @@
       "apparel": "Shells, pants, and jackets that'll brush against branches, rocks, or rough ground — where a small snag shouldn't become a big tear.",
       "pack": "Packs that get dragged over rocks or scraped against gear — ripstop keeps a small snag from growing into a big rip.",
       "shelter": "Tent flies and floors staked out over rough or rocky ground, where a small snag shouldn't become a big tear."
+    },
+    "goodForTeaser": "Gear that brushes rocks or branches",
+    "watchOutForTeaser": "Stops tears spreading, not punctures",
+    "goodForTeaserByCategory": {
+      "apparel": "Shells and pants that brush branches",
+      "pack": "Packs dragged over rocks or gear",
+      "shelter": "Tents staked on rough, rocky ground"
     }
   },
   {
@@ -154,7 +202,9 @@
     "short": "A soft natural wool that resists odor and regulates temperature.",
     "explain": "Merino wool is a finer, softer sheep's wool common in base layers and socks. It wicks sweat, keeps you warm even when damp, and resists building up odor on multi-day trips better than most synthetics — though it costs more and dries slower.",
     "goodFor": "Multi-day trips where you can't do laundry — it resists odor far longer than synthetic base layers, and stays comfortable across a range of temps.",
-    "watchOutFor": "It's pricier, dries slower than synthetics once it's actually soaked, and some people find wool itchy even in fine merino form — worth trying one on if you're sensitive to that."
+    "watchOutFor": "It's pricier, dries slower than synthetics once it's actually soaked, and some people find wool itchy even in fine merino form — worth trying one on if you're sensitive to that.",
+    "goodForTeaser": "Multi-day trips with no laundry access",
+    "watchOutForTeaser": "Pricier, slower-drying, can feel itchy"
   },
   {
     "id": "gore-tex",
@@ -168,6 +218,12 @@
     "watchOutForByCategory": {
       "footwear": "In footwear especially, a waterproof membrane also blocks your foot's sweat from escaping, so your feet can end up damp from the inside on hot days even though no rain got in.",
       "apparel": "A waterproof membrane doesn't breathe as well as an unlined shell, so on high-output efforts (uphill, aerobic) you may still run hot and clammy even in dry conditions."
+    },
+    "goodForTeaser": "All-around, dependable rain protection",
+    "watchOutForTeaser": "Costs more than non-membrane fabric",
+    "watchOutForTeaserByCategory": {
+      "footwear": "Can trap sweat inside on hot days",
+      "apparel": "Breathes less than an unlined shell"
     }
   },
   {
@@ -178,7 +234,8 @@
     "short": "The toughest, most breathable Gore-Tex tier.",
     "explain": "Gore-Tex Pro is the top tier of Gore-Tex, built with a tougher inner backer and tuned for heavy, sustained use in rough conditions — mountaineering and ski touring rather than casual day hikes. It costs more but holds up to more abuse.",
     "goodFor": "Serious, repeated abuse — mountaineering, ski touring, guiding — where you need a shell that can take years of hard use.",
-    "watchOutFor": "It's overkill (and overpriced) for casual day hikes or travel; a standard Gore-Tex or 2.5-layer shell will do the job for less money and weight."
+    "watchOutFor": "It's overkill (and overpriced) for casual day hikes or travel; a standard Gore-Tex or 2.5-layer shell will do the job for less money and weight.",
+    "watchOutForTeaser": "Overkill for casual day hikes"
   },
   {
     "id": "gore-tex-paclite",
@@ -188,7 +245,9 @@
     "short": "A lighter, more packable, budget-friendly Gore-Tex.",
     "explain": "Paclite swaps Gore-Tex's usual soft inner liner for a thin sprayed-on coating, shaving weight and pack size at the cost of some durability and interior comfort. Good for an emergency shell you throw in your pack.",
     "goodFor": "A \"just in case\" rain shell you want to carry without really feeling its weight — day hikes, travel, or a backup layer.",
-    "watchOutFor": "The thinner interior liner can feel a bit clammy and less durable over the long run than pricier Gore-Tex versions — not the best pick as your only, everyday rain jacket."
+    "watchOutFor": "The thinner interior liner can feel a bit clammy and less durable over the long run than pricier Gore-Tex versions — not the best pick as your only, everyday rain jacket.",
+    "goodForTeaser": "Light 'just in case' rain shell",
+    "watchOutForTeaser": "Liner feels clammier, less durable"
   },
   {
     "id": "gore-tex-infinium",
@@ -198,7 +257,8 @@
     "short": "Windproof and water-resistant, but not fully waterproof.",
     "explain": "Gore-Tex Infinium is a separate line from regular Gore-Tex — it blocks wind and resists light moisture while breathing very well, but it isn't meant to handle sustained rain. Think windproof softshells and cold-weather midlayers, not rain jackets.",
     "goodFor": "Cold, dry, windy days where you want a breathable wind block, like a midlayer or softshell for winter activity.",
-    "watchOutFor": "It will not keep you dry in real rain — if the forecast includes actual rainfall, this is the wrong fabric to rely on."
+    "watchOutFor": "It will not keep you dry in real rain — if the forecast includes actual rainfall, this is the wrong fabric to rely on.",
+    "goodForTeaser": "Cold, windy days needing a wind block"
   },
   {
     "id": "event",
@@ -208,7 +268,9 @@
     "short": "A waterproof, breathable membrane competing with Gore-Tex.",
     "explain": "eVent is another waterproof/breathable membrane technology, often praised for breathing a bit better during hard aerobic effort than some Gore-Tex versions, though it can be less common and pricier.",
     "goodFor": "Aerobic, high-output activities (fast hiking, climbing) where you want waterproofing but breathe harder than average.",
-    "watchOutFor": "It's less common than Gore-Tex, so selection and availability of eVent gear is more limited, and it can run pricier for similar performance."
+    "watchOutFor": "It's less common than Gore-Tex, so selection and availability of eVent gear is more limited, and it can run pricier for similar performance.",
+    "goodForTeaser": "Aerobic activities like fast hiking",
+    "watchOutForTeaser": "Less common than Gore-Tex, pricier"
   },
   {
     "id": "polartec",
@@ -218,7 +280,9 @@
     "short": "A fabric brand covering fleece, stretch, and insulation types.",
     "explain": "Polartec makes many different fabrics under one name, so check which type: \"Alpha\" is a breathable active insulation for aerobic activity, \"Power Stretch\" and \"Power Grid\" are stretchy grid-fleece layers, and \"Thermal Pro\" is a warm, fuzzy fleece.",
     "goodFor": "Active layering — picking the right Polartec type matters: Alpha for aerobic insulation, Power Grid/Stretch for a breathable midlayer, Thermal Pro for pure warmth.",
-    "watchOutFor": "Because \"Polartec\" covers many different fabrics, don't assume one Polartec product behaves like another — check which specific type it is before assuming it fits your use case."
+    "watchOutFor": "Because \"Polartec\" covers many different fabrics, don't assume one Polartec product behaves like another — check which specific type it is before assuming it fits your use case.",
+    "goodForTeaser": "Match the Polartec type to your use",
+    "watchOutForTeaser": "Many different fabrics under one name"
   },
   {
     "id": "neoshell",
@@ -228,7 +292,8 @@
     "short": "A waterproof fabric built to breathe unusually well during hard effort.",
     "explain": "NeoShell is a waterproof membrane from Polartec designed to breathe noticeably better than many traditional waterproof fabrics during high-output activity like climbing or fast hiking, while still holding a solid waterproof rating.",
     "goodFor": "High-output winter activities (ski touring, ice climbing, fast-paced hiking) where you sweat heavily but still need real waterproofing.",
-    "watchOutFor": "It's less common than Gore-Tex, so fewer jacket options exist, and it tends to run on the pricier end."
+    "watchOutFor": "It's less common than Gore-Tex, so fewer jacket options exist, and it tends to run on the pricier end.",
+    "watchOutForTeaser": "Less common than Gore-Tex, pricier"
   },
   {
     "id": "primaloft",
@@ -238,7 +303,9 @@
     "short": "A popular synthetic insulation brand.",
     "explain": "PrimaLoft is synthetic insulation that mimics down's warmth and compressibility while still insulating when wet. \"Gold\" is the warmest/highest-end tier, \"Silver\" is a mid-tier balance of warmth and cost, \"Black\" is often used for tougher, more water-resistant applications.",
     "goodFor": "Insulated jackets and gloves for damp or unpredictable weather, or anyone who wants down-like warmth without worrying about it getting wet.",
-    "watchOutFor": "For the same warmth, it packs down larger and weighs a bit more than down — less ideal if minimizing pack weight and size is your top priority."
+    "watchOutFor": "For the same warmth, it packs down larger and weighs a bit more than down — less ideal if minimizing pack weight and size is your top priority.",
+    "goodForTeaser": "Insulated jackets for damp weather",
+    "watchOutForTeaser": "Bulkier and heavier than down"
   },
   {
     "id": "thinsulate",
@@ -248,7 +315,9 @@
     "short": "3M's thin synthetic insulation, popular in gloves and boots.",
     "explain": "Thinsulate is a synthetic insulation made of very fine fibers that trap warm air without much bulk, adding warmth without making gloves, boots, or jackets feel thick. Like other synthetics, it keeps working even if it gets damp.",
     "goodFor": "Gloves, boots, and work wear where you want real warmth without bulk restricting movement or fit.",
-    "watchOutFor": "It's generally less warm for its weight than premium synthetics like PrimaLoft in jackets, so it's more common — and better suited — to gloves, boots, and footwear than as a main jacket insulation."
+    "watchOutFor": "It's generally less warm for its weight than premium synthetics like PrimaLoft in jackets, so it's more common — and better suited — to gloves, boots, and footwear than as a main jacket insulation.",
+    "goodForTeaser": "Gloves, boots, and work wear",
+    "watchOutForTeaser": "Less warm per weight than PrimaLoft"
   },
   {
     "id": "h2no",
@@ -258,7 +327,9 @@
     "short": "Patagonia's in-house waterproof/breathable fabric system.",
     "explain": "H2No is Patagonia's own waterproof, breathable fabric (not an outside brand's membrane), usually paired with a PFC-free DWR coating. It comes in 2-layer, 2.5-layer, and 3-layer versions — more layers generally means more durable and breathable, but heavier and pricier.",
     "goodFor": "Patagonia jackets and pants where you want solid waterproofing without paying for a name-brand membrane like Gore-Tex.",
-    "watchOutFor": "Performance varies by how many layers (2L/2.5L/3L) are used — check which version a specific product uses if breathability or durability matters to you, since \"H2No\" alone doesn't tell you that."
+    "watchOutFor": "Performance varies by how many layers (2L/2.5L/3L) are used — check which version a specific product uses if breathability or durability matters to you, since \"H2No\" alone doesn't tell you that.",
+    "goodForTeaser": "Patagonia jackets and pants",
+    "watchOutForTeaser": "Check the layer count (2L/2.5L/3L)"
   },
   {
     "id": "futurelight",
@@ -268,7 +339,9 @@
     "short": "The North Face's waterproof, highly breathable membrane.",
     "explain": "FUTURELIGHT is The North Face's waterproof/breathable membrane, built with a nanofiber spinning process that leaves it stretchier and more breathable than many older membranes, while still blocking rain.",
     "goodFor": "The North Face jackets, pants, and even shoes where you want strong breathability alongside waterproofing.",
-    "watchOutFor": "It's a newer technology than Gore-Tex, so there's less long-term, real-world durability track record — check reviews if longevity under heavy use matters to you."
+    "watchOutFor": "It's a newer technology than Gore-Tex, so there's less long-term, real-world durability track record — check reviews if longevity under heavy use matters to you.",
+    "goodForTeaser": "North Face jackets, pants, and shoes",
+    "watchOutForTeaser": "Newer, less proven than Gore-Tex"
   },
   {
     "id": "outdry-extreme",
@@ -278,7 +351,9 @@
     "short": "Columbia's membrane worn on the outside of the jacket.",
     "explain": "Most waterproof jackets hide their membrane between fabric layers, which can still \"wet out\" (soak and feel heavy) on the outer face. OutDry Extreme puts the waterproof membrane on the outside instead, so the surface itself can't soak up water — it just beads and rolls off.",
     "goodFor": "Wet, sloppy conditions where you're sick of a jacket's face fabric soaking up water and feeling heavy (\"wetting out\").",
-    "watchOutFor": "The membrane-on-the-outside design can feel stiffer against abrasion (packs, branches) than a traditional fabric-faced shell, and the finish can show scuffs more visibly."
+    "watchOutFor": "The membrane-on-the-outside design can feel stiffer against abrasion (packs, branches) than a traditional fabric-faced shell, and the finish can show scuffs more visibly.",
+    "goodForTeaser": "Wet conditions, won't soak at the face",
+    "watchOutForTeaser": "Feels stiffer, shows scuffs more"
   },
   {
     "id": "omni-tech",
@@ -288,7 +363,8 @@
     "short": "Columbia's everyday waterproof/breathable fabric.",
     "explain": "Omni-Tech is Columbia's standard waterproof-breathable fabric line, used across many of their more affordable rain jackets — it pulls sweat vapor away from your skin while blocking rain from outside.",
     "goodFor": "Budget-friendly rain protection for everyday hiking and casual outdoor use.",
-    "watchOutFor": "It generally isn't as breathable or long-lasting as premium membranes like Gore-Tex — fine for casual use, less ideal for hard, sweaty efforts."
+    "watchOutFor": "It generally isn't as breathable or long-lasting as premium membranes like Gore-Tex — fine for casual use, less ideal for hard, sweaty efforts.",
+    "watchOutForTeaser": "Less breathable than premium membranes"
   },
   {
     "id": "omni-heat",
@@ -298,7 +374,9 @@
     "short": "A warmth-boosting lining with tiny dots that reflect body heat.",
     "explain": "Omni-Heat is a lining printed with small silver dots (similar idea to an emergency blanket) that reflect some of your body heat back toward you, while gaps between the dots still let sweat vapor escape. It's about added warmth, not waterproofing.",
     "goodFor": "Cold-weather layers (jackets, boots, gloves) where you want a warmth boost without adding bulk.",
-    "watchOutFor": "It adds warmth, not waterproofing or breathability on its own — don't confuse it with a rain-protection feature."
+    "watchOutFor": "It adds warmth, not waterproofing or breathability on its own — don't confuse it with a rain-protection feature.",
+    "goodForTeaser": "Cold-weather jackets, boots, gloves",
+    "watchOutForTeaser": "Adds warmth, not waterproofing"
   },
   {
     "id": "pertex-quantum",
@@ -308,7 +386,8 @@
     "short": "A lightweight, tightly-woven nylon that holds in down or synthetic fill.",
     "explain": "Pertex Quantum is a light, softly-woven fabric used as the outer shell of down jackets and sleeping bags. It isn't meant to be waterproof — its job is to let the insulation underneath fully loft up while resisting wind and light moisture.",
     "goodFor": "Ultralight down jackets and sleeping bags where you want the insulation to loft up fully without added weight.",
-    "watchOutFor": "It's not waterproof — don't expect a Pertex Quantum-shelled jacket to handle real rain; it's built for dry cold, not wet weather."
+    "watchOutFor": "It's not waterproof — don't expect a Pertex Quantum-shelled jacket to handle real rain; it's built for dry cold, not wet weather.",
+    "goodForTeaser": "Ultralight down jackets and bags"
   },
   {
     "id": "pertex-shield",
@@ -318,7 +397,9 @@
     "short": "A lightweight waterproof, breathable fabric for rain shells.",
     "explain": "Pertex Shield is a waterproof/breathable membrane fabric (competing with Gore-Tex and similar), built in layers for a shell that keeps rain out while staying light and breathable.",
     "goodFor": "Lightweight rain shells for backpacking where shaving grams matters.",
-    "watchOutFor": "Being lighter sometimes means a bit less rugged — check the denier of the face fabric if you expect to bushwhack or scramble over rock in it."
+    "watchOutFor": "Being lighter sometimes means a bit less rugged — check the denier of the face fabric if you expect to bushwhack or scramble over rock in it.",
+    "goodForTeaser": "Lightweight rain shells, shaving grams",
+    "watchOutForTeaser": "Lighter, so sometimes less rugged"
   },
   {
     "id": "cordura",
@@ -331,6 +412,11 @@
     "watchOutFor": "It's not waterproof by itself, and it adds cost and weight versus plain nylon of the same denier — worth it where durability matters, less so where it doesn't.",
     "goodForByCategory": {
       "apparel": "Reinforced high-wear zones on pants and jackets — knees, seat, elbows — where scuffing and abrasion are the main threat."
+    },
+    "goodForTeaser": "High-wear zones on packs and boots",
+    "watchOutForTeaser": "Not waterproof alone; adds cost/weight",
+    "goodForTeaserByCategory": {
+      "apparel": "Reinforced knees, seat, elbows"
     }
   },
   {
@@ -341,7 +427,9 @@
     "short": "An extremely light, waterproof, very strong laminated fabric (formerly Cuben Fiber).",
     "explain": "DCF (once known as Cuben Fiber) is a non-woven laminate — crisscrossed ultra-strong fibers sandwiched in thin plastic film — used for ultralight backpacks, tents, and stuff sacks. It's naturally waterproof and very strong for its weight, but expensive and less forgiving of abrasion than woven nylon.",
     "goodFor": "Ultralight backpacking or thru-hiking gear (packs, tents, stuff sacks) where every gram counts and you want guaranteed waterproofness.",
-    "watchOutFor": "It's expensive, and while strong against tearing, it doesn't resist abrasion as gracefully as woven nylon — rubbing against rock or sand over time can wear through the laminate faster than you'd expect."
+    "watchOutFor": "It's expensive, and while strong against tearing, it doesn't resist abrasion as gracefully as woven nylon — rubbing against rock or sand over time can wear through the laminate faster than you'd expect.",
+    "goodForTeaser": "Ultralight thru-hiking gear",
+    "watchOutForTeaser": "Expensive, wears through with abrasion"
   },
   {
     "id": "x-pac",
@@ -351,7 +439,9 @@
     "short": "A layered, laminated fabric used in durable, lightly waterproof packs.",
     "explain": "X-Pac is a laminated fabric made of several thin layers (a face fabric, a waterproof film, and a backing) bonded together, giving it light weight, decent waterproofness, and good shape-holding structure. It's a common alternative to Dyneema Composite Fabric on packs that want more abrasion resistance.",
     "goodFor": "Packs that want some of DCF's light weight and waterproofness, but with sturdier abrasion resistance and a lower price.",
-    "watchOutFor": "It's heavier than Dyneema Composite Fabric for the same waterproofness and strength, so dedicated ultralight thru-hikers often still prefer DCF despite the cost."
+    "watchOutFor": "It's heavier than Dyneema Composite Fabric for the same waterproofness and strength, so dedicated ultralight thru-hikers often still prefer DCF despite the cost.",
+    "goodForTeaser": "Packs wanting some of DCF's benefits",
+    "watchOutForTeaser": "Heavier than Dyneema Composite Fabric"
   },
   {
     "id": "vibram",
@@ -361,7 +451,9 @@
     "short": "A well-known rubber sole brand built for grip and durability.",
     "explain": "Vibram makes rubber outsoles found on many hiking boots and shoes, known for reliable grip on wet rock, mud, and uneven terrain. \"Megagrip\" is one of their higher-traction rubber compounds, often seen on boots meant for scrambling or technical terrain.",
     "goodFor": "Hiking boots and shoes where reliable grip on wet rock, mud, or loose terrain matters most.",
-    "watchOutFor": "A grippier, more aggressive Vibram sole often means a stiffer, heavier shoe — great for rugged trails, overkill (and less comfortable) for a casual walk on pavement."
+    "watchOutFor": "A grippier, more aggressive Vibram sole often means a stiffer, heavier shoe — great for rugged trails, overkill (and less comfortable) for a casual walk on pavement.",
+    "goodForTeaser": "Boots/shoes needing reliable grip",
+    "watchOutForTeaser": "Grippier soles are stiffer and heavier"
   },
   {
     "id": "r-value",
@@ -373,7 +465,8 @@
     "explain": "R-value measures how well a sleeping pad blocks cold from the ground beneath you — higher means warmer. Roughly: under 2 is fine for warm-weather trips, 2-4 covers 3-season use, and 5.5+ is meant for winter camping. R-values of stacked pads simply add together.",
     "ratingType": "rvalue",
     "goodFor": "Matching a sleeping pad to the season — check this number before assuming any pad will keep you warm enough.",
-    "watchOutFor": "A warm sleeping bag paired with a low-R-value pad can still leave you cold from the ground up — the pad's R-value matters just as much as the bag's temperature rating."
+    "watchOutFor": "A warm sleeping bag paired with a low-R-value pad can still leave you cold from the ground up — the pad's R-value matters just as much as the bag's temperature rating.",
+    "watchOutForTeaser": "Pad R-value matters as much as the bag"
   },
   {
     "id": "freestanding-tent",
@@ -383,7 +476,8 @@
     "short": "A tent that holds its shape on poles alone, no staking required to stand up.",
     "explain": "A freestanding tent uses its own pole structure to hold its shape, so you can set it up (and even pick it up and move it) without staking it down — handy on rocky or sandy ground. It still needs stakes for real wind resistance, just not to stand up at all.",
     "goodFor": "Camping on rock slabs, sand, platforms, or anywhere stakes don't hold well, since you can pitch it without staking into the ground.",
-    "watchOutFor": "Freestanding doesn't mean storm-proof — you still need to stake it (and guy it out) for real wind and rain resistance, especially above treeline."
+    "watchOutFor": "Freestanding doesn't mean storm-proof — you still need to stake it (and guy it out) for real wind and rain resistance, especially above treeline.",
+    "goodForTeaser": "Camping on rock, sand, platforms"
   },
   {
     "id": "tent-wall-construction",
@@ -393,7 +487,9 @@
     "short": "Whether the tent has a separate inner tent plus rainfly, or just one layer.",
     "explain": "Double-wall tents have a separate breathable inner tent plus a waterproof outer rainfly, with an air gap between them that helps reduce condensation. Single-wall tents use one waterproof-breathable layer to save weight, but tend to collect more condensation inside, especially in humid or still air.",
     "goodFor": "Double-wall: most 3-season camping where you want less condensation and more comfort. Single-wall: fast-and-light missions (alpine climbing) where shaving weight matters more than a dry interior.",
-    "watchOutFor": "Single-wall tents can leave you waking up to a damp interior from condensation, especially in humid air or still conditions — not ideal for casual car camping where comfort matters more than grams saved."
+    "watchOutFor": "Single-wall tents can leave you waking up to a damp interior from condensation, especially in humid air or still conditions — not ideal for casual car camping where comfort matters more than grams saved.",
+    "goodForTeaser": "Double: comfort. Single: light & fast",
+    "watchOutForTeaser": "Single-wall traps more condensation"
   },
   {
     "id": "midsole",
@@ -403,7 +499,9 @@
     "short": "The cushioning layer between the outsole and your foot.",
     "explain": "The midsole is the foam layer that cushions each step and shapes how a shoe feels underfoot. EVA foam is lighter and more flexible; TPU (or polyurethane) is denser, heavier, and holds its cushioning longer before packing out.",
     "goodFor": "EVA for a lighter, more flexible everyday hiking shoe; firmer TPU/polyurethane midsoles for heavier loads or long-term durability on thru-hikes.",
-    "watchOutFor": "Softer EVA foam cushions well at first but compresses and loses bounce faster over hundreds of miles than firmer midsole materials."
+    "watchOutFor": "Softer EVA foam cushions well at first but compresses and loses bounce faster over hundreds of miles than firmer midsole materials.",
+    "goodForTeaser": "EVA is light; firmer foam lasts longer",
+    "watchOutForTeaser": "Softer foam wears out faster"
   },
   {
     "id": "lug-depth",
@@ -414,7 +512,9 @@
     "short": "How deep the traction teeth on the sole are.",
     "explain": "Lugs are the raised bumps on a shoe's outsole that bite into dirt, mud, and rock for grip. Deeper, more widely-spaced lugs grip loose or muddy trails better and shed mud more easily; shallow lugs are smoother and quieter on hard, flat ground.",
     "goodFor": "Deep lugs (4mm+) for muddy, loose, or steep trails; shallow lugs for groomed trails, gravel roads, or everyday walking.",
-    "watchOutFor": "Very deep, aggressive lugs can feel clunky and less stable on flat pavement or rock slab compared to a smoother sole."
+    "watchOutFor": "Very deep, aggressive lugs can feel clunky and less stable on flat pavement or rock slab compared to a smoother sole.",
+    "goodForTeaser": "Deep lugs for mud, not groomed trails",
+    "watchOutForTeaser": "Deep lugs feel clunky on pavement"
   },
   {
     "id": "rock-plate",
@@ -424,7 +524,9 @@
     "short": "A stiff plate inside the sole that shields your foot from sharp rocks.",
     "explain": "A rock plate is a thin, semi-rigid sheet of plastic or carbon fiber built into the midsole that keeps sharp rocks and roots from poking through and bruising your foot, at the cost of some flexibility.",
     "goodFor": "Rocky, technical trails where stepping on sharp stones is a given — it lets you move confidently without constantly picking footing to avoid bruising your sole.",
-    "watchOutFor": "It stiffens the whole shoe, which can make it feel less nimble or \"connected\" to the ground on smooth, easy trail."
+    "watchOutFor": "It stiffens the whole shoe, which can make it feel less nimble or \"connected\" to the ground on smooth, easy trail.",
+    "goodForTeaser": "Rocky trails with lots of sharp stones",
+    "watchOutForTeaser": "Stiffens the shoe, less nimble feel"
   },
   {
     "id": "heel-to-toe-drop",
@@ -435,7 +537,9 @@
     "short": "How much higher the heel sits than the toe.",
     "explain": "This is the difference in cushioning height between the heel and the forefoot, measured in millimeters. A higher drop (8mm+) encourages landing on your heel and feels familiar to most walkers; a low or zero drop keeps your foot flatter and shifts more work onto your calves and ankles.",
     "goodFor": "Higher drop (8mm+) if you're used to traditional shoes or want extra heel cushioning; low drop (0-4mm) if you're working on a more natural, midfoot-strike form.",
-    "watchOutFor": "Switching to a much lower drop than you're used to can stress your calves and Achilles if you do it too quickly — ease in gradually."
+    "watchOutFor": "Switching to a much lower drop than you're used to can stress your calves and Achilles if you do it too quickly — ease in gradually.",
+    "goodForTeaser": "Higher drop for traditional shoe feel",
+    "watchOutForTeaser": "Lowering drop too fast strains calves"
   },
   {
     "id": "stack-height",
@@ -446,7 +550,9 @@
     "short": "How much cushioning sits between your foot and the ground.",
     "explain": "Stack height is the total thickness of the midsole beneath your foot. More stack means more cushioning and protection from sharp trail obstacles, but also less direct \"ground feel\" and a slightly less stable, higher-off-the-ground ride.",
     "goodFor": "High stack (30mm+) for long days and rocky terrain where cushioning reduces fatigue; low stack for technical trails where precise footing matters more than cushioning.",
-    "watchOutFor": "A very high stack height can feel tippy on uneven, technical terrain since your foot sits further from the ground."
+    "watchOutFor": "A very high stack height can feel tippy on uneven, technical terrain since your foot sits further from the ground.",
+    "goodForTeaser": "High stack cushions long, rocky days",
+    "watchOutForTeaser": "Very high stack can feel tippy"
   },
   {
     "id": "mesh-upper",
@@ -456,7 +562,9 @@
     "short": "The fabric top of a shoe, built to breathe and drain quickly.",
     "explain": "The upper is everything above the sole — laces, tongue, and the fabric wrapped around your foot. A mesh upper is woven to let air (and water) pass through easily, keeping feet cooler but offering less protection and no real water resistance.",
     "goodFor": "Hot weather and trail running, where keeping feet cool and letting water drain out fast (after a creek crossing) matters more than staying dry.",
-    "watchOutFor": "Mesh offers little protection from debris, cold, or water getting in — don't expect it to keep your feet dry or warm."
+    "watchOutFor": "Mesh offers little protection from debris, cold, or water getting in — don't expect it to keep your feet dry or warm.",
+    "goodForTeaser": "Hot weather and trail running",
+    "watchOutForTeaser": "Little protection from debris or cold"
   },
   {
     "id": "nubuck-leather",
@@ -466,7 +574,8 @@
     "short": "A tougher, pricier leather upper material used on burlier boots.",
     "explain": "Nubuck (and full-grain leather) is a thicker, more abrasion- and water-resistant upper material than mesh or synthetic fabric, commonly seen on heavier-duty hiking boots. It's more durable but heavier, less breathable, and needs occasional conditioning.",
     "goodFor": "Rugged, multi-day backpacking boots meant to last years and shrug off scuffs and brush.",
-    "watchOutFor": "It's heavier and less breathable than mesh or synthetic uppers, and needs occasional leather conditioner to stay water-resistant."
+    "watchOutFor": "It's heavier and less breathable than mesh or synthetic uppers, and needs occasional leather conditioner to stay water-resistant.",
+    "watchOutForTeaser": "Heavier, less breathable than mesh"
   },
   {
     "id": "toe-box",
@@ -476,7 +585,9 @@
     "short": "The space inside the front of a shoe where your toes sit.",
     "explain": "The toe box is the front portion of a shoe's interior. A wider toe box lets toes splay naturally, which helps on long descents and reduces black toenails and blisters; a narrower toe box is more precise for technical footing but can feel cramped on long days.",
     "goodFor": "A roomier toe box on long descents, hot weather (feet swell), or if you have wider feet.",
-    "watchOutFor": "Too roomy a toe box can let your foot slide around inside the shoe on technical terrain, reducing precision and control."
+    "watchOutFor": "Too roomy a toe box can let your foot slide around inside the shoe on technical terrain, reducing precision and control.",
+    "goodForTeaser": "Roomier toe box for descents, hot feet",
+    "watchOutForTeaser": "Too roomy lets your foot slide around"
   },
   {
     "id": "shank",
@@ -486,7 +597,9 @@
     "short": "A rigid insert that stiffens a boot lengthwise and side-to-side.",
     "explain": "A shank is a firm piece of plastic or metal built into the midsole that adds stiffness to a boot, supporting heavier loads and improving stability on uneven ground, at the cost of flexibility and some weight.",
     "goodFor": "Carrying a heavy backpacking load or walking on uneven, rocky terrain where a stiffer platform underfoot helps stability.",
-    "watchOutFor": "A stiff shank makes a boot feel less flexible and more fatiguing on flat, easy trails or pavement where you don't need the extra support."
+    "watchOutFor": "A stiff shank makes a boot feel less flexible and more fatiguing on flat, easy trails or pavement where you don't need the extra support.",
+    "goodForTeaser": "Heavy loads on uneven, rocky terrain",
+    "watchOutForTeaser": "Feels stiff and tiring on flat trails"
   },
   {
     "id": "insole-footbed",
@@ -496,7 +609,9 @@
     "short": "The removable cushioned layer you step directly on inside a shoe.",
     "explain": "The insole (or footbed) is the layer you stand on inside the shoe — it's usually removable, so it can be swapped for a custom orthotic or an aftermarket insole if the stock one doesn't fit your foot well.",
     "goodFor": "Anyone with specific arch or support needs — since insoles are removable, you can swap in your own orthotic without replacing the whole shoe.",
-    "watchOutFor": "A basic stock insole that comes with a shoe is rarely as supportive as an aftermarket or custom orthotic, especially for long days or existing foot issues."
+    "watchOutFor": "A basic stock insole that comes with a shoe is rarely as supportive as an aftermarket or custom orthotic, especially for long days or existing foot issues.",
+    "goodForTeaser": "Anyone needing specific arch support",
+    "watchOutForTeaser": "Stock insoles aren't very supportive"
   },
   {
     "id": "gusseted-tongue",
@@ -506,7 +621,8 @@
     "short": "A tongue sewn to the sides of the shoe to keep out debris.",
     "explain": "A gusseted tongue is stitched or bonded to the sides of the shoe's upper rather than left loose, sealing the gap that dirt, sand, and small pebbles would otherwise slip through.",
     "goodFor": "Dusty, sandy, or scree-covered trails where debris sneaking into your shoe is a constant annoyance.",
-    "watchOutFor": "It's a small nice-to-have, not a dealbreaker — pair with gaiters on truly debris-heavy terrain instead of relying on this alone."
+    "watchOutFor": "It's a small nice-to-have, not a dealbreaker — pair with gaiters on truly debris-heavy terrain instead of relying on this alone.",
+    "watchOutForTeaser": "A small nice-to-have, not essential"
   },
   {
     "id": "heel-counter",
@@ -516,7 +632,9 @@
     "short": "A stiff cup around the heel that locks it in place.",
     "explain": "The heel counter is a firm (often plastic) structure built into the back of a shoe or boot that cradles your heel, preventing it from sliding side-to-side or lifting with each step.",
     "goodFor": "Steep, uneven terrain where heel slippage causes blisters — a firm heel counter keeps your foot locked in place.",
-    "watchOutFor": "A heel counter that doesn't match the shape of your heel can create pressure points and blisters, even if the rest of the shoe fits well — always worth trying on."
+    "watchOutFor": "A heel counter that doesn't match the shape of your heel can create pressure points and blisters, even if the rest of the shoe fits well — always worth trying on.",
+    "goodForTeaser": "Steep terrain prone to heel slippage",
+    "watchOutForTeaser": "Poor fit can cause pressure points"
   },
   {
     "id": "boot-cut-height",
@@ -526,7 +644,8 @@
     "short": "How far up the ankle a hiking shoe or boot extends.",
     "explain": "Low-cut shoes stop below the ankle bone (lightest, most flexible), mid-cut boots cover the ankle (a balance of support and mobility), and high-cut boots extend further up the leg (max ankle support and debris protection, most weight).",
     "goodFor": "Low-cut for day hikes with a light pack; mid or high-cut for heavier packs, rougher terrain, or if you have a history of rolled ankles.",
-    "watchOutFor": "More ankle coverage doesn't necessarily prevent ankle rolls — ankle strength and trail awareness matter more than boot height for most hikers, and taller boots add weight and reduce flexibility."
+    "watchOutFor": "More ankle coverage doesn't necessarily prevent ankle rolls — ankle strength and trail awareness matter more than boot height for most hikers, and taller boots add weight and reduce flexibility.",
+    "watchOutForTeaser": "Coverage doesn't prevent ankle rolls"
   },
   {
     "id": "gaiters",
@@ -536,7 +655,9 @@
     "short": "Fabric sleeves that seal the gap between your shoe and pant leg.",
     "explain": "Gaiters wrap around your lower leg and the top of your shoe to keep dirt, gravel, sand, and snow from getting into your footwear. They're mainly about keeping debris out, not about waterproofing, though some models add water resistance too.",
     "goodFor": "Sandy, scree, or snowy trails where debris constantly works its way into your shoes.",
-    "watchOutFor": "Don't expect gaiters alone to keep your feet dry in deep water or heavy rain — that's a job for waterproof footwear, not the gaiter."
+    "watchOutFor": "Don't expect gaiters alone to keep your feet dry in deep water or heavy rain — that's a job for waterproof footwear, not the gaiter.",
+    "goodForTeaser": "Sandy, scree, or snowy trails",
+    "watchOutForTeaser": "Won't keep feet dry in deep water"
   },
   {
     "id": "hiking-sock-material",
@@ -546,7 +667,9 @@
     "short": "The two main fabric choices for hiking socks, each with different strengths.",
     "explain": "Wool (usually merino) socks insulate even when damp and resist odor far longer, making them the pick for multi-day trips. Synthetic socks (polyester/nylon) dry faster, cost less, and often hold up better under heavy daily mileage.",
     "goodFor": "Wool for multi-day trips where you can't wash socks; synthetic for day hikes, hot weather, or when quick drying matters most.",
-    "watchOutFor": "Cotton socks (not wool or synthetic) are the one to avoid entirely for hiking — they hold moisture and are a leading cause of blisters."
+    "watchOutFor": "Cotton socks (not wool or synthetic) are the one to avoid entirely for hiking — they hold moisture and are a leading cause of blisters.",
+    "goodForTeaser": "Wool for multi-day trips, no washing",
+    "watchOutForTeaser": "Avoid cotton — it causes blisters"
   },
   {
     "id": "trail-running-shoes-vs-boots",
@@ -556,7 +679,9 @@
     "short": "Lighter, more flexible footwear built for speed over ankle support.",
     "explain": "Trail running shoes trade the ankle support, stiffness, and durability of hiking boots for a much lighter, more flexible ride that's easier on your legs over long days. Many backpackers now use them even with a full pack, though it's a different feel than a traditional boot.",
     "goodFor": "Day hikes, fast-and-light trips, or backpackers who want to reduce fatigue from heavy footwear, especially on well-maintained trails.",
-    "watchOutFor": "Less structure means less protection on very rough, rocky, or off-trail terrain, and they typically wear out faster than a sturdy boot."
+    "watchOutFor": "Less structure means less protection on very rough, rocky, or off-trail terrain, and they typically wear out faster than a sturdy boot.",
+    "goodForTeaser": "Day hikes and fast-and-light trips",
+    "watchOutForTeaser": "Less protection on rough terrain"
   },
   {
     "id": "microspikes",
@@ -566,7 +691,9 @@
     "short": "Stretchy, spiked attachments that strap over your shoes for icy trails.",
     "explain": "Microspikes are a rubber harness with small metal spikes that stretches over your existing shoes or boots, giving grip on icy or packed-snow trails without needing a dedicated winter boot or full crampons.",
     "goodFor": "Icy or packed-snow trail conditions in 3-season hiking shoes, especially shoulder-season hikes with patchy ice.",
-    "watchOutFor": "They're not a substitute for real crampons on steep, hard alpine snow or ice — microspikes are built for trail ice, not mountaineering terrain."
+    "watchOutFor": "They're not a substitute for real crampons on steep, hard alpine snow or ice — microspikes are built for trail ice, not mountaineering terrain.",
+    "goodForTeaser": "Icy or packed-snow trail conditions",
+    "watchOutForTeaser": "Not a substitute for real crampons"
   },
   {
     "id": "contagrip",
@@ -576,7 +703,9 @@
     "short": "Salomon's outsole rubber brand, an alternative to Vibram.",
     "explain": "Contagrip is Salomon's in-house outsole rubber, used across their hiking and trail running shoes as their own answer to Vibram — built for grip across varied, often wet or muddy terrain.",
     "goodFor": "Buying into the Salomon shoe ecosystem, where Contagrip is the standard (rather than Vibram) across most of their trail and hiking lineup.",
-    "watchOutFor": "It's brand-specific to Salomon, so you can't compare it apples-to-apples with a Vibram rating on another brand's shoe — go by reviews and terrain type instead."
+    "watchOutFor": "It's brand-specific to Salomon, so you can't compare it apples-to-apples with a Vibram rating on another brand's shoe — go by reviews and terrain type instead.",
+    "goodForTeaser": "Buying into the Salomon shoe lineup",
+    "watchOutForTeaser": "Can't compare directly to Vibram"
   },
   {
     "id": "torso-length",
@@ -596,7 +725,9 @@
     "short": "The padded belt that transfers most of a pack's weight to your hips.",
     "explain": "A proper hip belt sits on top of your hip bones (not your waist) and carries up to 80% of a loaded pack's weight there instead of on your shoulders, since your hips and legs can handle sustained load far better than your shoulders can.",
     "goodFor": "Any backpacking trip with real weight on your back — a well-fitted hip belt is the single biggest factor in all-day pack comfort.",
-    "watchOutFor": "A hip belt worn too high (on your waist instead of your hip bones) pushes all that weight back onto your shoulders, defeating its whole purpose."
+    "watchOutFor": "A hip belt worn too high (on your waist instead of your hip bones) pushes all that weight back onto your shoulders, defeating its whole purpose.",
+    "goodForTeaser": "Any trip with real weight on your back",
+    "watchOutForTeaser": "Worn too high strains your shoulders"
   },
   {
     "id": "load-lifters",
@@ -606,7 +737,8 @@
     "short": "Straps near your shoulders that pull the pack's weight closer to your back.",
     "explain": "Load lifters run from the top of your shoulder straps up to the pack frame, and when snugged to roughly a 45-degree angle, they pull the load in closer to your body — reducing the feeling of the pack pulling backward away from you.",
     "goodFor": "Fine-tuning pack fit on the trail — tightening load lifters slightly can relieve shoulder strain on long climbs.",
-    "watchOutFor": "Overtightening them can pull the pack too high and create pressure points at the top of your shoulders — aim for that 45-degree angle, not maximum tightness."
+    "watchOutFor": "Overtightening them can pull the pack too high and create pressure points at the top of your shoulders — aim for that 45-degree angle, not maximum tightness.",
+    "watchOutForTeaser": "Overtightening strains your shoulders"
   },
   {
     "id": "internal-frame",
@@ -616,7 +748,8 @@
     "short": "A hidden support structure built into the back panel of most modern packs.",
     "explain": "An internal frame uses stays or a frame sheet hidden inside the back panel to transfer weight to your hips while keeping the pack body-hugging and stable on uneven trail — the standard design for nearly all hiking and backpacking packs today.",
     "goodFor": "Pretty much all hiking and backpacking — it's the default for good reason, offering stability on uneven terrain that external frames don't match.",
-    "watchOutFor": "Internal frame packs sit closer to your back, which traps more heat and sweat than an external frame's gap — a tradeoff for the better balance and stability."
+    "watchOutFor": "Internal frame packs sit closer to your back, which traps more heat and sweat than an external frame's gap — a tradeoff for the better balance and stability.",
+    "watchOutForTeaser": "Traps more heat than an external frame"
   },
   {
     "id": "ventilated-back-panel",
@@ -626,7 +759,9 @@
     "short": "A mesh or raised panel that creates airflow between your back and the pack.",
     "explain": "Instead of the pack sitting flush against your back, a ventilated (sometimes called \"trampoline\") back panel uses a tensioned mesh or molded channels to create a gap for air to move through, cutting down on sweaty-back discomfort.",
     "goodFor": "Hot-weather hiking or anyone who runs sweaty — it noticeably reduces how soaked your back gets under a loaded pack.",
-    "watchOutFor": "The air gap moves the pack's weight slightly further from your back, which can make heavy loads feel marginally less stable than a pack that sits flush."
+    "watchOutFor": "The air gap moves the pack's weight slightly further from your back, which can make heavy loads feel marginally less stable than a pack that sits flush.",
+    "goodForTeaser": "Hot-weather hiking, sweaty backs",
+    "watchOutForTeaser": "Can feel less stable with heavy loads"
   },
   {
     "id": "roll-top-closure",
@@ -636,7 +771,9 @@
     "short": "A pack opening you roll shut instead of zipping, so it can expand or compress.",
     "explain": "A roll-top closes by folding the fabric over on itself several times and buckling it down, rather than using a zipper. It lets the pack's main compartment expand when full or cinch down small when it's not, and it's inherently more weatherproof since there's no zipper for water to find.",
     "goodFor": "Packs you want weatherproofed with minimal fuss, or where volume needs change trip to trip (resupply days vs. light days).",
-    "watchOutFor": "Quick access is slower than a zippered panel — you can't just unzip and grab something from the middle of the pack."
+    "watchOutFor": "Quick access is slower than a zippered panel — you can't just unzip and grab something from the middle of the pack.",
+    "goodForTeaser": "Weatherproofing with flexible volume",
+    "watchOutForTeaser": "Slower access than a zippered panel"
   },
   {
     "id": "compression-straps",
@@ -646,7 +783,9 @@
     "short": "Straps on the outside of a pack that cinch down its load to stop it shifting.",
     "explain": "Compression straps run across or around the outside of a pack and pull the load tight against the frame, stopping gear from shifting around inside (which throws off your balance) and letting you shrink the pack's profile when it's not fully loaded.",
     "goodFor": "Any pack that's not always packed to the brim — cinching compression straps on a partial load keeps weight stable and close to your back.",
-    "watchOutFor": "Leaving them loose on a half-full pack lets gear shift around with every step, which gets tiring and throws off your balance on technical terrain."
+    "watchOutFor": "Leaving them loose on a half-full pack lets gear shift around with every step, which gets tiring and throws off your balance on technical terrain.",
+    "goodForTeaser": "Packs not always packed to the brim",
+    "watchOutForTeaser": "Loose straps let gear shift around"
   },
   {
     "id": "daisy-chain",
@@ -656,7 +795,9 @@
     "short": "A row of loops on the outside of a pack for clipping on extra gear.",
     "explain": "A daisy chain is a strip of looped webbing sewn onto the outside of a pack, giving you attachment points to clip on items like trekking poles, a helmet, or a sleeping pad using a carabiner or small strap.",
     "goodFor": "Carrying bulky items that don't fit inside the pack, like a foam sleeping pad, ice axe, or wet gear you want to dry while you walk.",
-    "watchOutFor": "Gear strapped to the outside is more exposed to rain, branches, and snagging than anything packed inside — use it for the right items, not everything."
+    "watchOutFor": "Gear strapped to the outside is more exposed to rain, branches, and snagging than anything packed inside — use it for the right items, not everything.",
+    "goodForTeaser": "Bulky items that don't fit inside",
+    "watchOutForTeaser": "More exposed to rain and snagging"
   },
   {
     "id": "pack-volume",
@@ -667,7 +808,9 @@
     "short": "How much gear a backpack can hold, measured in liters.",
     "explain": "Pack volume tells you the total carrying capacity in liters. Roughly: 20-35L suits day hikes, 35-50L covers most 1-3 night trips, and 50-70L+ is for longer, colder, or winter trips needing more food, fuel, and insulation.",
     "goodFor": "Matching pack size to trip length and season — buying bigger \"just in case\" usually just tempts you to overpack and carry more weight than you need.",
-    "watchOutFor": "A pack that's too big invites overpacking, and one that's too small forces you to strap gear on the outside — think about your typical trip length, not your longest hypothetical one."
+    "watchOutFor": "A pack that's too big invites overpacking, and one that's too small forces you to strap gear on the outside — think about your typical trip length, not your longest hypothetical one.",
+    "goodForTeaser": "Matching pack size to trip length",
+    "watchOutForTeaser": "Too big invites overpacking"
   },
   {
     "id": "hydration-sleeve",
@@ -677,7 +820,9 @@
     "short": "An internal pocket in a pack sized to hold a water bladder.",
     "explain": "A hydration sleeve is a dedicated internal pocket, usually with a port near the top for the drinking tube to exit, built to hold a soft water reservoir (bladder) so you can sip while walking without stopping to dig out a bottle.",
     "goodFor": "Hiking where you want to drink steadily without stopping — handy for hot weather or long, exposed climbs.",
-    "watchOutFor": "Reservoirs are harder than bottles to see your remaining water level in, and harder to refill at a quick creek crossing without taking the pack off."
+    "watchOutFor": "Reservoirs are harder than bottles to see your remaining water level in, and harder to refill at a quick creek crossing without taking the pack off.",
+    "goodForTeaser": "Drinking steadily without stopping",
+    "watchOutForTeaser": "Harder to see water level than bottles"
   },
   {
     "id": "vestibule",
@@ -687,7 +832,9 @@
     "short": "Covered storage space outside a tent's inner door.",
     "explain": "A vestibule is the covered area created where the rainfly extends beyond the tent body, usually by the door. It's dry space to stash muddy boots and packs without bringing them inside the sleeping area.",
     "goodFor": "Keeping wet or muddy gear (boots, packs) out of the sleeping area while still protected from rain.",
-    "watchOutFor": "A small vestibule can feel cramped if you're cooking under it in bad weather — check vestibule size if you plan to do that regularly."
+    "watchOutFor": "A small vestibule can feel cramped if you're cooking under it in bad weather — check vestibule size if you plan to do that regularly.",
+    "goodForTeaser": "Keeping wet, muddy gear outside",
+    "watchOutForTeaser": "Feels cramped if cooking under it"
   },
   {
     "id": "bathtub-floor",
@@ -697,7 +844,8 @@
     "short": "A tent floor that curves up the walls a few inches to block ground water.",
     "explain": "A bathtub floor is a waterproof tent floor that extends up the sidewalls a few inches before seams meet the mesh/fabric walls, so pooling water or splashback can't seep in at ground level.",
     "goodFor": "Any wet-ground camping — a higher bathtub wall gives more protection if you pitch somewhere that holds puddles.",
-    "watchOutFor": "It doesn't help if you pitch in a spot that actually floods — a bathtub floor manages splash and runoff, not standing water."
+    "watchOutFor": "It doesn't help if you pitch in a spot that actually floods — a bathtub floor manages splash and runoff, not standing water.",
+    "watchOutForTeaser": "Won't help if the site actually floods"
   },
   {
     "id": "guylines",
@@ -707,7 +855,8 @@
     "short": "Cords that anchor a tent to the ground for extra wind stability.",
     "explain": "Guylines are thin cords that run from loops on the tent (guyout points) to stakes in the ground, tensioning the fabric so it doesn't flap or collapse in wind. They're easy to skip in calm weather but important whenever wind picks up.",
     "goodFor": "Any exposed or windy campsite — staking out guylines meaningfully increases how much wind a tent can handle.",
-    "watchOutFor": "Skipping guylines to save setup time is fine on a calm night, but leaves your tent more vulnerable if wind picks up unexpectedly overnight."
+    "watchOutFor": "Skipping guylines to save setup time is fine on a calm night, but leaves your tent more vulnerable if wind picks up unexpectedly overnight.",
+    "watchOutForTeaser": "Skipping them risks a stormy night"
   },
   {
     "id": "rainfly",
@@ -717,7 +866,9 @@
     "short": "The waterproof outer cover that goes over a tent's inner body.",
     "explain": "The rainfly is a separate waterproof layer that drapes over the tent's main body (which is often just mesh) to keep rain and wind out while still letting the inner tent breathe. Full-coverage flies protect more in storms; partial-coverage flies save weight but expose more mesh to wind-driven rain.",
     "goodFor": "Full-coverage flies for exposed or stormy conditions; partial-coverage flies for fair-weather trips where you want more stargazing and ventilation.",
-    "watchOutFor": "A partial-coverage rainfly can let wind-driven rain reach the mesh walls in a real storm — check coverage if you expect rough weather."
+    "watchOutFor": "A partial-coverage rainfly can let wind-driven rain reach the mesh walls in a real storm — check coverage if you expect rough weather.",
+    "goodForTeaser": "Full coverage for stormy campsites",
+    "watchOutForTeaser": "Partial coverage lets rain reach mesh"
   },
   {
     "id": "tent-footprint",
@@ -727,7 +878,9 @@
     "short": "A separate ground sheet that protects a tent floor from wear.",
     "explain": "A footprint is a custom-cut sheet (usually sold separately) that goes under the tent floor to absorb abrasion from rocks and roots, protecting the tent's own floor fabric from punctures and wear over time.",
     "goodFor": "Extending the life of a tent floor, especially on rough or rocky campsites, or as emergency ground protection if you ever pitch without the tent body.",
-    "watchOutFor": "A footprint cut larger than the tent floor can actually collect rainwater underneath the tent instead of keeping it out — make sure it's sized to sit just inside the tent's edges."
+    "watchOutFor": "A footprint cut larger than the tent floor can actually collect rainwater underneath the tent instead of keeping it out — make sure it's sized to sit just inside the tent's edges.",
+    "goodForTeaser": "Extending your tent floor's lifespan",
+    "watchOutForTeaser": "Oversized ones can collect rainwater"
   },
   {
     "id": "tent-seasons",
@@ -737,7 +890,9 @@
     "short": "Whether a tent is built for mild weather or real winter conditions.",
     "explain": "3-season tents are lighter, more ventilated, and built for spring through fall — fine for rain and wind but not real snow load. 4-season tents use stronger pole structures and heavier fabric to handle snow loading and sustained high winds, at the cost of weight and airflow.",
     "goodFor": "3-season tents for the vast majority of hiking and backpacking trips; 4-season tents specifically for winter camping or exposed, high-altitude conditions.",
-    "watchOutFor": "A 3-season tent can sag or collapse under real snow load — don't take one into true winter conditions expecting 4-season performance."
+    "watchOutFor": "A 3-season tent can sag or collapse under real snow load — don't take one into true winter conditions expecting 4-season performance.",
+    "goodForTeaser": "3-season tents for most trips",
+    "watchOutForTeaser": "Can sag or collapse under snow load"
   },
   {
     "id": "tent-pole-material",
@@ -747,7 +902,8 @@
     "short": "What the tent's structural poles are made of.",
     "explain": "Most tent poles are aluminum (often from DAC) — strong, a bit flexible, and reasonably priced. Carbon fiber poles are lighter but pricier and less tolerant of sudden side impacts, which is why most 3-season tents still default to aluminum.",
     "goodFor": "Aluminum for most trips — it's a dependable, affordable standard; carbon if shaving every possible gram matters more than cost.",
-    "watchOutFor": "Carbon poles can crack under a sudden sideways impact (like stepping on one) in a way aluminum would just bend and survive."
+    "watchOutFor": "Carbon poles can crack under a sudden sideways impact (like stepping on one) in a way aluminum would just bend and survive.",
+    "watchOutForTeaser": "Carbon can crack; aluminum just bends"
   },
   {
     "id": "hubbed-poles",
@@ -757,7 +913,8 @@
     "short": "Tent poles pre-connected at joints so the structure pops up as one piece.",
     "explain": "A hubbed pole system has the poles permanently joined at key connection points, so instead of threading several separate poles, you unfold one connected structure and the tent shape appears almost instantly.",
     "goodFor": "Fast, simple setup, especially solo or in bad weather when you want the tent up quickly.",
-    "watchOutFor": "Hub joints are a specific failure point — if one cracks, it can be harder to field-repair than a simple separate pole section."
+    "watchOutFor": "Hub joints are a specific failure point — if one cracks, it can be harder to field-repair than a simple separate pole section.",
+    "goodForTeaser": "Fast, simple setup, even solo"
   },
   {
     "id": "bivy-sack",
@@ -767,7 +924,9 @@
     "short": "A minimal, breathable shell that replaces a full tent.",
     "explain": "A bivy sack is a close-fitting waterproof/breathable shell that zips around your sleeping bag, acting as the smallest, lightest possible shelter — essentially a one-person weatherproof sock instead of a full tent.",
     "goodFor": "Fast-and-light solo trips, alpine missions, or as an emergency backup shelter where minimal weight matters more than comfort.",
-    "watchOutFor": "There's no room to sit up, change clothes, or escape bad weather except by lying down — it's a sleep system, not a shelter you can hang out in."
+    "watchOutFor": "There's no room to sit up, change clothes, or escape bad weather except by lying down — it's a sleep system, not a shelter you can hang out in.",
+    "goodForTeaser": "Fast-and-light solo or alpine trips",
+    "watchOutForTeaser": "No room to sit up or change clothes"
   },
   {
     "id": "self-inflating-pad",
@@ -777,7 +936,9 @@
     "short": "A foam-and-air pad that partially inflates itself when you open the valve.",
     "explain": "A self-inflating pad has open-cell foam inside that expands and draws in air on its own once you open the valve — you typically still top it off with a few breaths. It blends the reliability of foam with more cushioning and warmth than foam alone.",
     "goodFor": "Car camping and general backpacking where a balance of comfort, warmth, and reasonable reliability (vs. a pure air pad) matters.",
-    "watchOutFor": "It's heavier and bulkier than a pure air pad for the same warmth — dedicated ultralight backpackers usually skip it for that reason."
+    "watchOutFor": "It's heavier and bulkier than a pure air pad for the same warmth — dedicated ultralight backpackers usually skip it for that reason.",
+    "goodForTeaser": "Car camping and general backpacking",
+    "watchOutForTeaser": "Heavier/bulkier than a pure air pad"
   },
   {
     "id": "closed-cell-foam-pad",
@@ -787,7 +948,9 @@
     "short": "A simple foam pad that can't puncture or go flat.",
     "explain": "A closed-cell foam pad is a solid slab of dense foam — no air chambers, so it can never puncture or leak. It's less cushioned than an air pad but essentially indestructible and reliable in any conditions.",
     "goodFor": "Backup/emergency insulation, cold-weather trips (as a second pad under an air pad), or anyone who wants zero risk of a flat pad ruining a trip.",
-    "watchOutFor": "It's noticeably less comfortable on bare ground than an air or self-inflating pad — most people don't want it as their only pad for anything but the shortest, lightest trips."
+    "watchOutFor": "It's noticeably less comfortable on bare ground than an air or self-inflating pad — most people don't want it as their only pad for anything but the shortest, lightest trips.",
+    "goodForTeaser": "Backup insulation, zero puncture risk",
+    "watchOutForTeaser": "Less comfortable than other pad types"
   },
   {
     "id": "air-pad",
@@ -797,7 +960,9 @@
     "short": "A pad that's mostly just air, inflated by mouth or a pump sack.",
     "explain": "An air pad is a sealed air chamber (or several) that you blow up or pump by hand, giving the best warmth and cushioning for its packed size and weight of any pad type — at the cost of being puncturable.",
     "goodFor": "Backpackers who want maximum comfort and warmth for minimum packed size and weight.",
-    "watchOutFor": "A puncture on trail can mean a very uncomfortable, cold night — always carry the repair kit it comes with, and consider a backup plan for remote trips."
+    "watchOutFor": "A puncture on trail can mean a very uncomfortable, cold night — always carry the repair kit it comes with, and consider a backup plan for remote trips.",
+    "goodForTeaser": "Max comfort for minimum packed size",
+    "watchOutForTeaser": "A puncture means a cold, rough night"
   },
   {
     "id": "mummy-bag",
@@ -807,7 +972,9 @@
     "short": "A tapered sleeping bag shape that hugs your body to save weight and warmth.",
     "explain": "A mummy bag narrows toward the feet and has a fitted hood, trimming away extra fabric (and the air you'd have to heat) compared to a roomier rectangular bag. It's the standard shape for backpacking because it's lighter and warmer for its size.",
     "goodFor": "Backpacking and cold-weather trips where warmth-to-weight matters most.",
-    "watchOutFor": "The snug fit can feel confining if you move around a lot in your sleep or have claustrophobia concerns — a roomier rectangular bag trades some efficiency for comfort."
+    "watchOutFor": "The snug fit can feel confining if you move around a lot in your sleep or have claustrophobia concerns — a roomier rectangular bag trades some efficiency for comfort.",
+    "goodForTeaser": "Backpacking and cold-weather trips",
+    "watchOutForTeaser": "Snug fit can feel confining to some"
   },
   {
     "id": "baffle-construction",
@@ -817,7 +984,9 @@
     "short": "How the insulation is stitched into separate chambers to stop it shifting.",
     "explain": "Baffles are internal walls that keep down or synthetic fill from clumping in one spot. Sewn-through baffles (stitching straight through both fabric layers) are lighter but create thin cold spots at each seam; box baffles add a wall of fabric between the layers so the fill stays fully lofted everywhere, at a small weight and cost penalty.",
     "goodFor": "Box baffles for serious cold-weather bags and jackets where even warmth matters; sewn-through for warm-weather or budget gear where the cold-spot tradeoff is minor.",
-    "watchOutFor": "Sewn-through baffles create slightly thinner, colder spots right at each seam line — usually fine in mild conditions, more noticeable in serious cold."
+    "watchOutFor": "Sewn-through baffles create slightly thinner, colder spots right at each seam line — usually fine in mild conditions, more noticeable in serious cold.",
+    "goodForTeaser": "Box baffle: cold. Sewn-through: budget",
+    "watchOutForTeaser": "Creates thin, colder spots at seams"
   },
   {
     "id": "draft-collar",
@@ -827,7 +996,9 @@
     "short": "An insulated tube around the neck opening that seals in warm air.",
     "explain": "A draft collar is a tube of insulation around a sleeping bag's neck opening that cinches down to stop your body heat from escaping out the top, separate from the zipper draft tube.",
     "goodFor": "Cold-weather bags where sealing in every bit of warmth matters — look for this on anything rated below freezing.",
-    "watchOutFor": "On warmer-rated bags it's often skipped entirely to save weight and cost, which is fine since you don't need it in mild conditions."
+    "watchOutFor": "On warmer-rated bags it's often skipped entirely to save weight and cost, which is fine since you don't need it in mild conditions.",
+    "goodForTeaser": "Cold-weather bags sealing in warmth",
+    "watchOutForTeaser": "Often skipped on warmer-rated bags"
   },
   {
     "id": "zipper-draft-tube",
@@ -837,7 +1008,8 @@
     "short": "An insulated tube running behind a sleeping bag's zipper.",
     "explain": "A draft tube is a stuffed tube of fabric that runs the length of a sleeping bag's zipper on the inside, blocking cold air and drafts from leaking through the zipper's teeth — a common, easy-to-miss cold spot otherwise.",
     "goodFor": "Any sleeping bag meant for real cold — it closes off one of the most common sources of nighttime drafts.",
-    "watchOutFor": "If it's missing or thin on a budget bag, expect a noticeably colder stripe right down the zipper line on chilly nights."
+    "watchOutFor": "If it's missing or thin on a budget bag, expect a noticeably colder stripe right down the zipper line on chilly nights.",
+    "watchOutForTeaser": "Missing it means a colder zipper line"
   },
   {
     "id": "en-iso-rating",
@@ -848,7 +1020,9 @@
     "short": "A standardized lab test for how warm a sleeping bag actually is.",
     "explain": "EN (older) and ISO (current) are independent lab tests that let you compare sleeping bags across different brands on a level playing field, rather than trusting each brand's own marketing number. Bags get two figures: a Comfort rating (lowest temp a \"cold sleeper\" stays comfortable) and a Lower Limit rating (lowest temp a \"warm sleeper\" stays comfortable).",
     "goodFor": "Comparing bags from different brands fairly — always prefer a bag listing an EN/ISO number over a bare marketing temperature with no test standard behind it.",
-    "watchOutFor": "If you tend to sleep cold, go by the Comfort rating, not the Lower Limit rating — using the wrong one for your body is the most common reason people end up colder than expected."
+    "watchOutFor": "If you tend to sleep cold, go by the Comfort rating, not the Lower Limit rating — using the wrong one for your body is the most common reason people end up colder than expected.",
+    "goodForTeaser": "Comparing bags across different brands",
+    "watchOutForTeaser": "Cold sleepers: use the Comfort rating"
   },
   {
     "id": "backpacking-quilt",
@@ -858,7 +1032,9 @@
     "short": "A sleeping bag with no bottom, saving weight by skipping insulation you'd crush anyway.",
     "explain": "A quilt drops the part of a sleeping bag that would sit under you, since body weight compresses that insulation flat and it stops working anyway (your sleeping pad handles warmth from below). It straps around a pad instead of fully enclosing you, saving real weight and pack space.",
     "goodFor": "Ultralight backpackers who already use a well-insulated pad and want to shave weight without sacrificing much real warmth.",
-    "watchOutFor": "It only works as well as the pad underneath it — without enough R-value from your pad, a quilt alone will leave you cold from below."
+    "watchOutFor": "It only works as well as the pad underneath it — without enough R-value from your pad, a quilt alone will leave you cold from below.",
+    "goodForTeaser": "Ultralight backpackers with a good pad",
+    "watchOutForTeaser": "Only as warm as the pad underneath"
   },
   {
     "id": "box-wall-baffle-apparel",
@@ -868,7 +1044,9 @@
     "short": "A jacket insulation construction that avoids cold spots at the seams.",
     "explain": "Like in sleeping bags, a box-wall baffle adds a strip of fabric between the inner and outer layers of an insulated jacket so the fill stays fully lofted right up to the seam, instead of getting pinched thin where the layers are stitched together.",
     "goodFor": "Serious cold-weather jackets where even warmth across the whole garment matters more than shaving grams or cost.",
-    "watchOutFor": "It adds weight and cost over simpler sewn-through construction — often not worth it for a 3-season jacket that won't see truly cold conditions."
+    "watchOutFor": "It adds weight and cost over simpler sewn-through construction — often not worth it for a 3-season jacket that won't see truly cold conditions.",
+    "goodForTeaser": "Serious cold-weather jackets",
+    "watchOutForTeaser": "Adds weight and cost over sewn-through"
   },
   {
     "id": "layering-system",
@@ -878,7 +1056,9 @@
     "short": "The standard base/mid/outer approach to dressing for changing conditions.",
     "explain": "The layering system splits clothing into three jobs: a snug base layer wicks sweat off your skin, a mid layer (fleece or puffy) traps warmth, and an outer layer (rain shell) blocks wind and rain. Stacking and shedding these as conditions change beats one thick, all-purpose coat.",
     "goodFor": "Any trip where temperature or effort level will change — climbing warms you up, summits are colder and windier, rain can start anytime.",
-    "watchOutFor": "Over-layering before you start moving is a common mistake — you'll likely warm up within the first 10-15 minutes of hiking and need to shed a layer."
+    "watchOutFor": "Over-layering before you start moving is a common mistake — you'll likely warm up within the first 10-15 minutes of hiking and need to shed a layer.",
+    "goodForTeaser": "Trips where temp or effort will change",
+    "watchOutForTeaser": "Over-layering before you start moving"
   },
   {
     "id": "softshell",
@@ -888,7 +1068,8 @@
     "short": "A stretchy, breathable jacket built for comfort in motion, not downpours.",
     "explain": "Softshell jackets use stretchy woven fabric that breathes well and blocks wind and light moisture, prioritizing comfort and mobility during activity over full waterproofing. They're built for \"weather you move through,\" not weather that sits on you.",
     "goodFor": "Cool, dry, active days — climbing, ski touring, or brisk hikes where you want wind protection and stretch without overheating.",
-    "watchOutFor": "A softshell will eventually soak through in sustained rain — it's not a substitute for a hardshell when real wet weather is forecast."
+    "watchOutFor": "A softshell will eventually soak through in sustained rain — it's not a substitute for a hardshell when real wet weather is forecast.",
+    "watchOutForTeaser": "Will eventually soak through in rain"
   },
   {
     "id": "hardshell",
@@ -898,7 +1079,9 @@
     "short": "A fully waterproof, less stretchy jacket built to block real weather.",
     "explain": "Hardshell jackets use a laminated waterproof/breathable membrane (Gore-Tex, H2No, and similar) to block out sustained rain, snow, and wind completely. They trade some stretch and breathability for that full weather protection.",
     "goodFor": "Actual storms, sustained rain, or any trip where getting soaked isn't an acceptable risk.",
-    "watchOutFor": "It's stiffer and less breathable than a softshell, so it can feel clammy if you wear it while working hard in conditions that aren't actually that wet."
+    "watchOutFor": "It's stiffer and less breathable than a softshell, so it can feel clammy if you wear it while working hard in conditions that aren't actually that wet.",
+    "goodForTeaser": "Actual storms or sustained rain",
+    "watchOutForTeaser": "Stiffer and less breathable"
   },
   {
     "id": "windshell",
@@ -908,7 +1091,8 @@
     "short": "An ultralight layer that blocks wind but isn't waterproof.",
     "explain": "A windshell is a minimal, often very packable layer designed purely to cut wind chill, without the weight, cost, or breathability tradeoffs of a full waterproof shell. It won't keep rain out for long.",
     "goodFor": "Breezy but dry conditions — ridge walks, exposed summits — where wind alone is the main discomfort, not rain.",
-    "watchOutFor": "It offers little to no real rain protection — don't mistake \"wind-resistant\" for \"waterproof\" when checking the forecast."
+    "watchOutFor": "It offers little to no real rain protection — don't mistake \"wind-resistant\" for \"waterproof\" when checking the forecast.",
+    "watchOutForTeaser": "Offers little real rain protection"
   },
   {
     "id": "upf",
@@ -920,7 +1104,8 @@
     "explain": "UPF rates how much ultraviolet radiation passes through a fabric, similar to SPF for sunscreen. UPF 50+ (the common top rating) blocks about 98% of UV rays, letting less than 2% through.",
     "ratingType": "upf",
     "goodFor": "Long days in direct sun — a UPF 50+ shirt is a one-time purchase that protects reliably, unlike sunscreen that needs reapplying.",
-    "watchOutFor": "A UPF rating from a chemical treatment (rather than the fabric's own weave) can fade with washing — check whether the rating is built into the fabric or just a coating."
+    "watchOutFor": "A UPF rating from a chemical treatment (rather than the fabric's own weave) can fade with washing — check whether the rating is built into the fabric or just a coating.",
+    "watchOutForTeaser": "A chemical-treatment rating can fade"
   },
   {
     "id": "pit-zips",
@@ -950,7 +1135,9 @@
     "short": "A treated zipper that resists water on its own, without a storm flap.",
     "explain": "A water-resistant zipper (YKK's Aquaguard is the common brand) has a coated tape and tighter teeth that block most water from working through, letting a jacket skip the extra weight of a separate storm flap over it.",
     "goodFor": "Lightweight shells where you want solid water resistance at the zipper without the added weight and bulk of a storm flap.",
-    "watchOutFor": "It's water-resistant, not fully waterproof — in sustained, driving rain, a storm flap still adds a meaningful extra barrier that a treated zipper alone doesn't fully match."
+    "watchOutFor": "It's water-resistant, not fully waterproof — in sustained, driving rain, a storm flap still adds a meaningful extra barrier that a treated zipper alone doesn't fully match.",
+    "goodForTeaser": "Light shells without a storm flap",
+    "watchOutForTeaser": "Resistant, not fully waterproof"
   },
   {
     "id": "articulated-fit",
@@ -960,7 +1147,9 @@
     "short": "Pre-curved sleeves or knees that move with your body instead of against it.",
     "explain": "An articulated fit means the sleeves or knees are cut and sewn with a slight pre-bend, matching the natural angle of a bent arm or knee, so the garment doesn't ride up or restrict movement during climbing, scrambling, or high steps.",
     "goodFor": "Climbing, scrambling, or any activity with your arms raised or legs lifted high and often.",
-    "watchOutFor": "That pre-curved cut can feel slightly odd when you're just standing around with your arms at your sides, rather than actively moving."
+    "watchOutFor": "That pre-curved cut can feel slightly odd when you're just standing around with your arms at your sides, rather than actively moving.",
+    "goodForTeaser": "Climbing or any arms-overhead activity",
+    "watchOutForTeaser": "Can feel odd just standing around"
   },
   {
     "id": "four-way-stretch",
@@ -970,7 +1159,9 @@
     "short": "Fabric that stretches both lengthwise and side-to-side.",
     "explain": "Most stretch fabric only gives in one direction. 4-way stretch fabric flexes both vertically and horizontally, moving with your body through a much wider range of motion — common in softshells and climbing pants.",
     "goodFor": "Climbing, scrambling, or any activity needing a full range of motion without the fabric fighting you.",
-    "watchOutFor": "More stretch fabric usually means less wind and water resistance than a stiffer woven fabric — there's a real tradeoff, not a pure upgrade."
+    "watchOutFor": "More stretch fabric usually means less wind and water resistance than a stiffer woven fabric — there's a real tradeoff, not a pure upgrade.",
+    "goodForTeaser": "Climbing or any full-motion activity",
+    "watchOutForTeaser": "Less wind/water resistance than woven"
   },
   {
     "id": "anti-microbial-treatment",
@@ -980,7 +1171,9 @@
     "short": "A fabric treatment (like Polygiene) that slows down odor-causing bacteria.",
     "explain": "An anti-microbial treatment is applied to synthetic fabric to slow the growth of the bacteria that cause sweat odor, helping synthetic base layers stay fresher longer — closing some of the odor-resistance gap with merino wool.",
     "goodFor": "Multi-day trips in synthetic clothing where you want some of merino wool's odor resistance without wool's price or slower drying time.",
-    "watchOutFor": "It reduces odor, it doesn't eliminate it, and the treatment can wear off with repeated washing over the life of the garment."
+    "watchOutFor": "It reduces odor, it doesn't eliminate it, and the treatment can wear off with repeated washing over the life of the garment.",
+    "goodForTeaser": "Multi-day trips in synthetic clothing",
+    "watchOutForTeaser": "Reduces odor, doesn't eliminate it"
   },
   {
     "id": "brushed-fleece",
@@ -990,7 +1183,9 @@
     "short": "A soft, lightweight fleece fabric brushed to feel fuzzy against skin.",
     "explain": "Brushed or microfleece fabric is mechanically brushed to raise a soft nap on the surface, giving it a cozy, fuzzy feel while staying thin and lightweight — common in midweight base layers and light midlayers.",
     "goodFor": "A comfortable, lightweight warm layer for cool (not frigid) conditions, especially worn directly against skin.",
-    "watchOutFor": "It's not wind-resistant on its own and compresses more than a thicker pile fleece — check if you need a wind layer over it."
+    "watchOutFor": "It's not wind-resistant on its own and compresses more than a thicker pile fleece — check if you need a wind layer over it.",
+    "goodForTeaser": "Comfortable warm layer for cool days",
+    "watchOutForTeaser": "Not wind-resistant; compresses easily"
   },
   {
     "id": "helmet-compatible-hood",
@@ -1000,7 +1195,9 @@
     "short": "A larger, roomier hood sized to fit over a climbing or ski helmet.",
     "explain": "A helmet-compatible hood is cut with extra volume and adjustment range so it fits comfortably over a climbing or ski helmet, not just a bare head — usually with drawcords to cinch it down snugly when worn without one.",
     "goodFor": "Climbing, mountaineering, or ski touring where you'll regularly wear a helmet under the hood.",
-    "watchOutFor": "Without cinching the drawcords down, a helmet-compatible hood can feel baggy and let in wind when worn bare-headed."
+    "watchOutFor": "Without cinching the drawcords down, a helmet-compatible hood can feel baggy and let in wind when worn bare-headed.",
+    "goodForTeaser": "Climbing or ski touring with a helmet",
+    "watchOutForTeaser": "Feels baggy if worn without a helmet"
   },
   {
     "id": "wire-brim-hood",
@@ -1010,7 +1207,8 @@
     "short": "A hood with a semi-rigid edge that holds its shape and shields your eyes.",
     "explain": "A wire (or laminate) brim is sewn into the front edge of a hood to hold its shape, acting like a small cap visor that keeps rain off your face and improves peripheral vision compared to a hood that just flops forward.",
     "goodFor": "Sustained rain where you need the hood up for long stretches and still want to see clearly.",
-    "watchOutFor": "It adds a bit of rigidity and weight to the hood versus a simple soft-edged one — a non-issue for most, but notable on ultralight gear."
+    "watchOutFor": "It adds a bit of rigidity and weight to the hood versus a simple soft-edged one — a non-issue for most, but notable on ultralight gear.",
+    "goodForTeaser": "Sustained rain, hood up for hours"
   },
   {
     "id": "taped-seams-apparel",
@@ -1020,7 +1218,9 @@
     "short": "Waterproof tape covering the stitching holes in a garment's seams.",
     "explain": "Every stitch through a waterproof fabric leaves tiny needle holes that water can seep through. Taped seams cover those stitch lines with a waterproof tape, sealing the garment's one major leak point. \"Fully taped\" covers every seam; \"critically taped\" covers only the most exposed ones (shoulders, hood) to save weight.",
     "goodFor": "Fully taped seams for serious, sustained rain; critically taped is a reasonable weight-saving compromise for milder conditions.",
-    "watchOutFor": "A high waterproof-rating fabric with poorly taped (or untaped) seams can still leak badly — the fabric spec alone doesn't guarantee a dry garment."
+    "watchOutFor": "A high waterproof-rating fabric with poorly taped (or untaped) seams can still leak badly — the fabric spec alone doesn't guarantee a dry garment.",
+    "goodForTeaser": "Full taping for sustained rain",
+    "watchOutForTeaser": "Untaped seams can still leak badly"
   },
   {
     "id": "base-layer-weight",
@@ -1030,7 +1230,9 @@
     "short": "How thick a base layer is, matched to temperature and activity level.",
     "explain": "Base layers are typically graded lightweight (cool weather, high output), midweight (cold, moderate output), or expedition/heavyweight (very cold, low output) — the heavier the fabric, the warmer but less breathable it is during hard effort.",
     "goodFor": "Matching base layer thickness to both temperature AND effort level — a hard-working hiker in the cold often wants a lighter base layer than a stationary observer in the same temperature.",
-    "watchOutFor": "Going too heavy for your actual activity level causes overheating and sweating, which then leaves you colder later once you stop moving and that sweat cools down."
+    "watchOutFor": "Going too heavy for your actual activity level causes overheating and sweating, which then leaves you colder later once you stop moving and that sweat cools down.",
+    "goodForTeaser": "Matching thickness to temp and effort",
+    "watchOutForTeaser": "Too heavy causes overheating"
   },
   {
     "id": "hollow-fiber-filter",
@@ -1040,7 +1242,9 @@
     "short": "A water filter made of bundled microscopic tubes that strain out pathogens.",
     "explain": "A hollow-fiber filter is a bundle of ultra-thin hollow tubes with a precisely-sized pore across their walls. Water is forced through the tube walls, physically straining out bacteria and protozoa too large to pass through.",
     "goodFor": "Reliable removal of bacteria and protozoa (giardia, crypto) from backcountry water sources — the standard choice for most backpacking filters.",
-    "watchOutFor": "Most hollow-fiber filters don't remove viruses (rare in backcountry water in the US/Canada, more relevant internationally) or dissolved chemicals — pair with a purifier or carbon stage if those are a concern."
+    "watchOutFor": "Most hollow-fiber filters don't remove viruses (rare in backcountry water in the US/Canada, more relevant internationally) or dissolved chemicals — pair with a purifier or carbon stage if those are a concern.",
+    "goodForTeaser": "Removes bacteria and protozoa reliably",
+    "watchOutForTeaser": "Doesn't remove viruses or chemicals"
   },
   {
     "id": "micron-rating",
@@ -1052,7 +1256,9 @@
     "explain": "A filter's micron rating is the size of its smallest pores — smaller numbers mean finer filtration and more types of pathogens blocked. A 0.1-micron \"absolute\" rating reliably blocks bacteria; most protozoa are larger and get caught even by less fine filters.",
     "ratingType": "micron",
     "goodFor": "Comparing how fine two filters' filtration actually is — a smaller micron number is the better number here, unlike most specs.",
-    "watchOutFor": "A finer (smaller-micron) filter clogs faster with sediment-heavy water, so it may need more frequent backflushing or cleaning than a slightly coarser one."
+    "watchOutFor": "A finer (smaller-micron) filter clogs faster with sediment-heavy water, so it may need more frequent backflushing or cleaning than a slightly coarser one.",
+    "goodForTeaser": "Comparing how fine two filters are",
+    "watchOutForTeaser": "Finer filters clog faster"
   },
   {
     "id": "activated-carbon-filter",
@@ -1062,7 +1268,9 @@
     "short": "A filter stage that improves taste and removes some chemicals, not pathogens.",
     "explain": "Activated carbon works by chemically adsorbing chlorine, certain chemicals, and bad tastes or odors — it doesn't physically strain out bacteria or protozoa the way a hollow-fiber or ceramic filter does, which is why it's usually paired with one of those rather than used alone.",
     "goodFor": "Improving the taste of water from a questionable-smelling source, or reducing certain chemical contaminants, as an add-on to a real pathogen filter.",
-    "watchOutFor": "On its own, it is not a reliable way to make unsafe water safe to drink — always pair it with a filter or purification method that actually removes pathogens."
+    "watchOutFor": "On its own, it is not a reliable way to make unsafe water safe to drink — always pair it with a filter or purification method that actually removes pathogens.",
+    "goodForTeaser": "Improves taste of questionable water",
+    "watchOutForTeaser": "Alone, it won't purify unsafe water"
   },
   {
     "id": "uv-purifier",
@@ -1072,7 +1280,8 @@
     "short": "A battery-powered wand that uses UV light to disable pathogens in water.",
     "explain": "A UV purifier uses ultraviolet light to scramble the DNA of bacteria, viruses, and protozoa in water so they can't reproduce and make you sick, without physically filtering out any particles or improving taste or clarity.",
     "goodFor": "Clear water sources where speed matters — UV treatment is very fast and doesn't require any pumping or squeezing.",
-    "watchOutFor": "It needs batteries (which can fail in the cold) and works best in clear water — cloudy or sediment-heavy water can shield pathogens from the UV light and reduce effectiveness."
+    "watchOutFor": "It needs batteries (which can fail in the cold) and works best in clear water — cloudy or sediment-heavy water can shield pathogens from the UV light and reduce effectiveness.",
+    "watchOutForTeaser": "Needs batteries; fails in cloudy water"
   },
   {
     "id": "chemical-treatment",
@@ -1082,7 +1291,9 @@
     "short": "Tablets or drops that chemically kill pathogens in water over time.",
     "explain": "Chemical treatments like chlorine dioxide or iodine tablets dissolve into water and kill pathogens over a waiting period (often 30 minutes to 4 hours depending on the pathogen and water temperature), without any pumping, squeezing, or filtering.",
     "goodFor": "Ultralight backup treatment, or as a backup method if your primary filter breaks — it's small, light, and simple.",
-    "watchOutFor": "You have to wait out the full treatment time before drinking — this isn't instant like a filter or UV purifier, and cold water needs even longer."
+    "watchOutFor": "You have to wait out the full treatment time before drinking — this isn't instant like a filter or UV purifier, and cold water needs even longer.",
+    "goodForTeaser": "Ultralight backup treatment",
+    "watchOutForTeaser": "Must wait out the full treatment time"
   },
   {
     "id": "gravity-filter",
@@ -1092,7 +1303,9 @@
     "short": "A filter that uses gravity alone to push water through, hands-free.",
     "explain": "A gravity filter hangs a bag of dirty water above a filter element and a clean reservoir below, letting gravity do the work of pushing water through — no pumping or squeezing required, which makes filtering large volumes for a group much less tiring.",
     "goodFor": "Groups and basecamp situations where you need to filter a lot of water with minimal effort — just hang it and walk away.",
-    "watchOutFor": "It's bulkier and slower than a simple squeeze filter, and needs somewhere to hang it — less practical for one person moving fast and light."
+    "watchOutFor": "It's bulkier and slower than a simple squeeze filter, and needs somewhere to hang it — less practical for one person moving fast and light.",
+    "goodForTeaser": "Groups and basecamp situations",
+    "watchOutForTeaser": "Bulkier, slower than a squeeze filter"
   },
   {
     "id": "squeeze-filter",
@@ -1102,7 +1315,9 @@
     "short": "A compact filter you screw onto a soft bottle and squeeze to push water through.",
     "explain": "A squeeze filter screws onto a soft, collapsible water bottle — you fill the bottle from a source, then squeeze it to force water through the filter into your mouth or another container. It's small, light, and the most common style for solo backpackers.",
     "goodFor": "Solo or small-group backpacking where you want a light, simple, reliable filter without extra gear.",
-    "watchOutFor": "The flow slows down as the filter clogs with use — regular backflushing (most come with a syringe for this) keeps it working at a reasonable speed."
+    "watchOutFor": "The flow slows down as the filter clogs with use — regular backflushing (most come with a syringe for this) keeps it working at a reasonable speed.",
+    "goodForTeaser": "Solo or small-group backpacking",
+    "watchOutForTeaser": "Flow slows as the filter clogs"
   },
   {
     "id": "lumens",
@@ -1114,7 +1329,9 @@
     "explain": "Lumens measure the total amount of light a headlamp puts out at a given setting. Higher lumens mean a brighter light, but very high settings also drain batteries much faster, so most headlamps let you step down to lower, longer-lasting modes.",
     "ratingType": "lumens",
     "goodFor": "Night hiking or route-finding in the dark, where a brighter max setting extends how far and clearly you can see.",
-    "watchOutFor": "Running on the highest lumen setting burns through batteries fast — reserve it for when you actually need to see far, and use a lower mode for camp chores."
+    "watchOutFor": "Running on the highest lumen setting burns through batteries fast — reserve it for when you actually need to see far, and use a lower mode for camp chores.",
+    "goodForTeaser": "Night hiking or route-finding",
+    "watchOutForTeaser": "High settings burn batteries fast"
   },
   {
     "id": "beam-distance",
@@ -1126,7 +1343,9 @@
     "explain": "Beam distance is how far out a headlamp's light remains bright enough to be useful, measured in meters, and it typically changes a lot between a headlamp's high, medium, and low settings.",
     "ratingType": "beamDistance",
     "goodFor": "Night hiking or trail running, where seeing further ahead gives you more reaction time on uneven terrain.",
-    "watchOutFor": "Manufacturer beam distance numbers are measured to a very low light threshold (barely visible) — in practice, the genuinely useful range for fast movement is usually shorter than the advertised number."
+    "watchOutFor": "Manufacturer beam distance numbers are measured to a very low light threshold (barely visible) — in practice, the genuinely useful range for fast movement is usually shorter than the advertised number.",
+    "goodForTeaser": "Night hiking or trail running",
+    "watchOutForTeaser": "Real range is shorter than advertised"
   },
   {
     "id": "regulated-output",
@@ -1136,7 +1355,8 @@
     "short": "A headlamp that keeps its brightness steady as the battery drains.",
     "explain": "A regulated headlamp electronically maintains consistent brightness on a given setting until the battery nearly dies, then drops off quickly — rather than slowly and unpredictably dimming the whole time, like unregulated lights do.",
     "goodFor": "Predictable performance on a trip — you'll know your light is still near full brightness right up until it suddenly needs a change or recharge.",
-    "watchOutFor": "Because regulated lights stay bright until they drop off sharply, you get less warning before they die — carry a backup or keep an eye on runtime rather than relying on a visible dimming warning."
+    "watchOutFor": "Because regulated lights stay bright until they drop off sharply, you get less warning before they die — carry a backup or keep an eye on runtime rather than relying on a visible dimming warning.",
+    "watchOutForTeaser": "Less warning before it suddenly dies"
   },
   {
     "id": "ipx-rating",
@@ -1147,7 +1367,9 @@
     "short": "A standardized scale for how well electronics resist water.",
     "explain": "IPX ratings grade water resistance on a numeric scale: IPX4 handles splashes from any direction, IPX7 survives brief full submersion (about a meter, 30 minutes), and IPX8 is rated for longer or deeper submersion. Higher numbers mean more protection.",
     "goodFor": "Checking whether a headlamp or electronic device can handle the rain or stream crossings you expect on a trip.",
-    "watchOutFor": "An IPX4 \"splashproof\" rating is not the same as being safe to submerge — check the specific number against what you actually expect to put the device through."
+    "watchOutFor": "An IPX4 \"splashproof\" rating is not the same as being safe to submerge — check the specific number against what you actually expect to put the device through.",
+    "goodForTeaser": "Checking a device's rain resistance",
+    "watchOutForTeaser": "Splashproof ≠ safe to submerge"
   },
   {
     "id": "trekking-pole-material",
@@ -1157,7 +1379,9 @@
     "short": "The two common materials trekking poles are made from, each with a different failure mode.",
     "explain": "Carbon fiber poles are lighter (20-30% less than aluminum) but can crack suddenly under a sharp sideways impact, like a fall or getting wedged in rocks. Aluminum poles are a bit heavier but tend to just bend under that same stress, which is often still usable to limp back out on.",
     "goodFor": "Carbon for shaving weight on long, controlled trail hiking; aluminum for rougher, scrambly terrain or if durability matters more to you than a few ounces.",
-    "watchOutFor": "If a pole fails far from the trailhead, a bent aluminum pole is often still usable — a cracked carbon pole usually isn't."
+    "watchOutFor": "If a pole fails far from the trailhead, a bent aluminum pole is often still usable — a cracked carbon pole usually isn't.",
+    "goodForTeaser": "Carbon for weight; aluminum for abuse",
+    "watchOutForTeaser": "Aluminum bends; carbon can crack"
   },
   {
     "id": "pole-lock-type",
@@ -1167,7 +1391,9 @@
     "short": "The two main ways trekking poles lock to a chosen length.",
     "explain": "Flick-lock (lever-lock) poles clamp shut with an external lever you can adjust and inspect at a glance, even with gloves on. Twist-lock poles tighten internally by twisting the sections, which is sleeker but can slip if it loosens, and is trickier to fix in freezing or wet conditions.",
     "goodFor": "Flick-lock for cold, wet conditions or if you'll be adjusting length often; either works fine for drier, milder conditions.",
-    "watchOutFor": "Twist-lock mechanisms can slowly loosen and slip under load if not checked occasionally, which isn't always obvious until the pole suddenly collapses mid-step."
+    "watchOutFor": "Twist-lock mechanisms can slowly loosen and slip under load if not checked occasionally, which isn't always obvious until the pole suddenly collapses mid-step.",
+    "goodForTeaser": "Flick-lock for cold, wet conditions",
+    "watchOutForTeaser": "Can slowly loosen and slip under load"
   },
   {
     "id": "trekking-pole-basket",
@@ -1177,7 +1403,9 @@
     "short": "The small disc near a pole's tip that stops it sinking into soft ground.",
     "explain": "A basket is the small disc a short distance up from a pole's tip, stopping the pole from punching straight through soft mud, sand, or snow. Trail baskets are small; larger snow baskets (often sold separately) are swapped in for winter use.",
     "goodFor": "Swapping to a larger snow basket for winter hiking or snowshoeing, where a standard trail basket would just sink straight through.",
-    "watchOutFor": "A trail basket left on in deep snow will barely slow the pole from sinking — swap to a snow basket if conditions call for it."
+    "watchOutFor": "A trail basket left on in deep snow will barely slow the pole from sinking — swap to a snow basket if conditions call for it.",
+    "goodForTeaser": "Swapping to a larger snow basket",
+    "watchOutForTeaser": "Trail baskets sink through deep snow"
   },
   {
     "id": "declination",
@@ -1187,7 +1415,8 @@
     "short": "The gap between true north and where your compass needle actually points.",
     "explain": "A compass needle points to magnetic north, which differs from true (map) north by an amount that varies by location — that difference is declination. Not adjusting for it can throw off navigation by a meaningful number of degrees, more in some regions than others.",
     "goodFor": "Any real map-and-compass navigation — check your local declination value and either adjust your compass for it or account for it in your calculations.",
-    "watchOutFor": "Ignoring declination is a classic beginner mistake that compounds over distance — a small-looking error in degrees can become a large miss over several miles."
+    "watchOutFor": "Ignoring declination is a classic beginner mistake that compounds over distance — a small-looking error in degrees can become a large miss over several miles.",
+    "watchOutForTeaser": "Ignoring it compounds over distance"
   },
   {
     "id": "topo-map-scale",
@@ -1197,7 +1426,9 @@
     "short": "How much real-world distance a given length on the map represents.",
     "explain": "Map scale (like 1:24,000) means one unit on the map equals 24,000 of that same unit in reality. Smaller ratios (1:24,000) show more fine detail over less area; larger ratios (1:100,000) cover more ground with less detail — useful for different kinds of trip planning.",
     "goodFor": "Detailed, technical route-finding (1:24,000 or finer) vs. big-picture trip overview planning (1:100,000 or coarser) — pick scale based on what you're actually trying to do with the map.",
-    "watchOutFor": "A large-scale overview map can hide terrain details (cliffs, stream crossings) that only show up on a finer-scale map — don't rely on it alone for technical navigation."
+    "watchOutFor": "A large-scale overview map can hide terrain details (cliffs, stream crossings) that only show up on a finer-scale map — don't rely on it alone for technical navigation.",
+    "goodForTeaser": "Match scale to the task at hand",
+    "watchOutForTeaser": "Overview maps can hide terrain details"
   },
   {
     "id": "bear-canister",
@@ -1207,7 +1438,9 @@
     "short": "A hard-sided container that keeps food smells sealed away from bears.",
     "explain": "A bear canister is a rigid, bear-proof container for storing food and scented items overnight, often required by land managers in certain high-bear-traffic areas. Unlike a hung bag, bears generally can't get into one even if they find it.",
     "goodFor": "Backpacking in areas that require or recommend them — check land manager rules before your trip, since some areas mandate them specifically.",
-    "watchOutFor": "It's heavier and bulkier than a simple food bag, and takes up fixed space in your pack regardless of how much food you're actually carrying."
+    "watchOutFor": "It's heavier and bulkier than a simple food bag, and takes up fixed space in your pack regardless of how much food you're actually carrying.",
+    "goodForTeaser": "Areas that require or recommend one",
+    "watchOutForTeaser": "Heavier and bulkier than a food bag"
   },
   {
     "id": "bear-spray",
@@ -1217,7 +1450,9 @@
     "short": "A high-concentration pepper spray meant to deter an aggressive bear at close range.",
     "explain": "Bear spray is a specially formulated, much stronger pepper spray designed to create a cloud that deters an approaching bear, meant purely as a close-range last resort — not as a repellent to apply to yourself or gear.",
     "goodFor": "Hiking in bear country as a last-resort defensive tool — carry it somewhere accessible (hip belt or chest holster), not buried in your pack.",
-    "watchOutFor": "It's only effective at close range and in the right wind direction — check the local wind before using it, and know that it offers no protection buried inside your pack where you can't reach it quickly."
+    "watchOutFor": "It's only effective at close range and in the right wind direction — check the local wind before using it, and know that it offers no protection buried inside your pack where you can't reach it quickly.",
+    "goodForTeaser": "Bear country, as a last resort",
+    "watchOutForTeaser": "Only works at close range, right wind"
   },
   {
     "id": "spf",
@@ -1228,6 +1463,8 @@
     "short": "How much longer sunscreen lets you stay in the sun before burning.",
     "explain": "SPF estimates how much longer treated skin takes to burn compared to untreated skin — SPF 30 blocks about 97% of UVB rays, SPF 50 about 98%. It's a different measurement than UPF, which rates fabric rather than sunscreen.",
     "goodFor": "Any exposed skin not already covered by UPF-rated clothing — hands, face, neck, ears.",
-    "watchOutFor": "SPF protection fades with sweat, swimming, and time — reapply regularly rather than assuming one application lasts all day, regardless of the number."
+    "watchOutFor": "SPF protection fades with sweat, swimming, and time — reapply regularly rather than assuming one application lasts all day, regardless of the number.",
+    "goodForTeaser": "Skin not covered by UPF clothing",
+    "watchOutForTeaser": "Fades with sweat, swimming, and time"
   }
 ]
