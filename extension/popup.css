@@ -37,6 +37,14 @@
   box-sizing: border-box;
 }
 
+/* Chrome shapes the actual popup window to match the root element's
+   rounded corners + clipping, so this has to live on html (not just
+   body) to round the popup itself rather than just its content. */
+html {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
 body {
   margin: 0;
   width: 380px;
